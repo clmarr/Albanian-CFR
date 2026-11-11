@@ -6,7 +6,7 @@ import UTILS
 # Source language and the point from which it exists in the lexicon are marked in the comment, surrounded by
     # the "circumfix" : STAGE_CIRCUMFIX
 
-OUTPUT ="gjALex.txt"
+OUTPUT ="gjALex.csv"
 STAGE_CIRCUMFIX = "_"
 NATIVE_NAMES = UTILS.STAGES + ["Albanian"]
 OUTPUT_HEADER = UTILS.STAGES

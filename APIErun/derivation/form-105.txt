@@ -1,31 +1,32 @@
-Derivation file for run '../Albanian-diachrony/Albanian-cfr/APIErun'; form ID 105:
-#ɟnˈexmoχ# >>> *#ɲˈɔm# ( GOLD : #ɲˈɔm#) :
-ɟ n ˈe x m o χ 
-*#ɟnˈeːmoː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#ɟnˈeːmoː#
-*#ɢnˈeːmoː# | 24 : [-cont,+hi,-sg] > [-front,+back,-hi,-round,-lab] / __ [+cons,+son]
-*#ɢnˈɑːmoː# | 51 : [+long,+front,-hi] > [-front,+back,+lo] 
-Archaic Proto-Albanian stage form : *#ɢnˈɑːmoː#
-*#ɢnˈɒːmoː# | 80 : [+long,+lo] > [+round,+lab] / __ ( [-syl] )* [+syl]
-*#ɡnˈɒːmoː# | 85 : [-cont,+back] > [+hi,-lo] 
-Classical Proto-Albanian stage form : *#ɡnˈɒːmoː#
-*#ŋnˈɒːmoː# | 87 : {ɡ n;n ɡ;n ɡʷ} > {ŋ n;ŋ ɡ;ŋ ɡʷ} 
-*#ɲˈɒːmoː# | 90 : [+cons,+hi] n > ɲ/ # __
-*#ɲˈɒːmu# | 125 : [+round,-lo,-prim,-hi] > [+hi,-long,-splng] 
-*#ɲˈɒmu# | 131 : [+round] > [-long,-splng] / __ [+lab,+cont] [-lo]
-Middle Proto-Albanian I stage form : *#ɲˈɒmu#
-*#ɲˈɔmu# | 163 : [+round,+lo] > [-lo,-tense,-cons,-lat,+cont,0delrel] 
-*#ɲˈomu# | 174 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian II stage form : *#ɲˈomu#
-Late Proto-Albanian I stage form : *#ɲˈomu#
-*#ɲˈɔmu# | 283 : [+syl,+round,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ɲˈɔ̃mu# | 339 : [-cons] > [+nas] / __ [+nas,+cons]
-Late Proto-Albanian II stage form : *#ɲˈɔ̃mu#
-*#ɲˈɔ̃mə# | 425 : [-stres,+round,-lo] > ə / __ #
-Late Proto-Albanian III stage form : *#ɲˈɔ̃mə#
-*#ɲˈɔ̃m# | 435 : [-back,-front,-stres] > ∅ / __ #
-Proto-Tosk-SGheg stage form : *#ɲˈɔ̃m#
-Proto-Tosk stage form : *#ɲˈɔ̃m#
-*#ɲˈɔm# | 573 : [-cons,+nas] > [-nas] 
-Old North Tosk stage form : *#ɲˈɔm#
-Final form : *#ɲˈɔm#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 105:
+#ɟˈenxtis# >>> *#ðˈind# ( GOLD : #ðˈɛn#) :
+ɟ ˈe n x t i s 
+Proto-Balkan-Indo-European stage form : *#ɟˈenxtis#
+*#ɟˈentis# | 21 : x > ∅ / [+syl] ( @ )* __
+*#d͡zˈentis# | 46 : [-cont,+front] > [+delrel,-sg,+strid,+cor,+ant,-distr,-front,-hi,-cont,+cons,0tense] 
+*#d͡zˈentih# | 58 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
+Archaic Proto-Albanian stage form : *#d͡zˈentih#
+*#d͡zˈentiːh# | 82 : [+hi,+front,+syl] > [+long] / __ [-syl]
+Classical Proto-Albanian stage form : *#d͡zˈentiːh#
+*#d͡zˈɛntiːh# | 120 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
+*#d͡zˈɛntih# | 121 : [+syl,+front,+hi] > [-long,-splng] 
+Middle Proto-Albanian I stage form : *#d͡zˈɛntih#
+*#d͡zˈɛntiːh# | 166 : [+syl,-round] > [+long] / __ [-son] ( [+cont,-syl] [-cont,-son] ( @ )* ) #
+*#d͡zˈɛntiː# | 167 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
+*#ðˈɛntiː# | 173 : [+delrel,+ant,+cor] > [+cont,+distr,-strid,-hi,-front,0delrel,+cor] 
+Middle Proto-Albanian II stage form : *#ðˈɛntiː#
+*#ðˈɛntɪː# | 188 : [-stres,+front,-lo] > [+hi,-tense,-cons,-lat,+cont,0delrel] / [+cons] __
+*#ðɪ̯ˈɛntɪː# | 205 : ∅ > ɪ̯ / @ __ [-round,-hi,+prim] [+cons,-lab] ( [-syl] )* [+front,-round,-cons]
+*#ðˈintɪː# | 225 : ɪ̯ [afront,+stres] > ∅ [-lo,ahi,-back,+front,+tense,-cons,-lat,+cont,0delrel]
+Late Proto-Albanian I stage form : *#ðˈintɪː#
+*#ðˈĩntɪː# | 339 : [-cons] > [+nas] / __ [+nas,+cons]
+Late Proto-Albanian II stage form : *#ðˈĩntɪː#
+*#ðˈĩntə# | 426 : [-stres,+hi] > ə / __ #
+*#ðˈĩndə# | 431 : [-cont,mlab,jfront] > [+voi] / [mlab,jfront,+nas,+cons] __
+Late Proto-Albanian III stage form : *#ðˈĩndə#
+*#ðˈĩnd# | 435 : [-back,-front,-stres] > ∅ / __ #
+Proto-Tosk-SGheg stage form : *#ðˈĩnd#
+Proto-Tosk stage form : *#ðˈĩnd#
+*#ðˈind# | 573 : [-cons,+nas] > [-nas] 
+Old North Tosk stage form : *#ðˈind#
+Final form : *#ðˈind#

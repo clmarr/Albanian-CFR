@@ -1,30 +1,38 @@
-Derivation file for run '../Albanian-diachrony/Albanian-cfr/APIErun'; form ID 194:
-#xˈessˈes# >>> *#jˈɛʃ# ( GOLD : #ˈiʃɛ#) :
-x ˈe s s ˈe s 
-Proto-Balkan-Indo-European stage form : *#xˈessˈes#
-*#ˈessˈes# | 16 : [-cor,-son,+cont] > ∅ / __ [-cons]
-*#ˈesses# | 50 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
-*#ˈesseh# | 58 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
-Archaic Proto-Albanian stage form : *#ˈesseh#
-Classical Proto-Albanian stage form : *#ˈesseh#
-*#ˈɛssɛh# | 120 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian I stage form : *#ˈɛssɛh#
-*#ˈɛssɛːh# | 166 : [+syl,-round] > [+long] / __ [-son] ( [+cont,-syl] [-cont,-son] ( @ )* ) #
-*#ˈɛssɛː# | 167 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
-Middle Proto-Albanian II stage form : *#ˈɛssɛː#
-*#ˈɛssɪː# | 188 : [-stres,+front,-lo] > [+hi,-tense,-cons,-lat,+cont,0delrel] / [+cons] __
-Late Proto-Albanian I stage form : *#ˈɛssɪː#
-*#ˈɛʃʃɪː# | 276 : s > ʃ 
-*#ˈɛːʃʃɪː# | 284 : [+prim,-tense] > [+long] / # __
-*#ˈɛːʃɪː# | 292 : [-son,acont,blab,chi] > ∅ / __ [-son,acont,blab,chi]
-Late Proto-Albanian II stage form : *#ˈɛːʃɪː#
-*#ˈiəʃɪː# | 376 : [+long,-hi,-lo,-tense,+prim] ∅ > [+hi,-long,+tense,-splng,-cons,-lat,+cont,0delrel] ə
-*#ˈie̯ʃɪː# | 379 : [ihi,itense,+syl,afront,bback,uround] [-back,-front,-cons] > [+hi,+tense,-cons,-lat,+cont,0delrel] [-syl,+tense,afront,bback,uround,ulab,0stres,0prim,-cons,-lat,+cont,0delrel]
-*#ˈie̯ʃə# | 426 : [-stres,+hi] > ə / __ #
-Late Proto-Albanian III stage form : *#ˈie̯ʃə#
-*#ˈie̯ʃ# | 435 : [-back,-front,-stres] > ∅ / __ #
-*#jˈɛʃ# | 452 : [cprim,-round] e̯ > j [cprim,-tense,-cons,-lat,+cont,0delrel]/ # ( ( @ )* [+syl] ( @ )* ) __
-Proto-Tosk-SGheg stage form : *#jˈɛʃ#
-Proto-Tosk stage form : *#jˈɛʃ#
-Old North Tosk stage form : *#jˈɛʃ#
-Final form : *#jˈɛʃ#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 194:
+#xˈessonteχs# >>> *#jˈaʃən# ( GOLD : #ˈiʃən#) :
+x ˈe s s o n t e χ s 
+*#xˈessontɑχs# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
+*#xˈessontɑːs# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#xˈessontɑːs#
+*#ˈessontɑːs# | 16 : [-cor,-son,+cont] > ∅ / __ [-cons]
+*#ˈessɑntɑːs# | 53 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
+*#ˈessɑntɑːh# | 58 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
+*#ˈessɑnnɑːh# | 61 : t > n / n __ [+lo] ( [-syl] )* #
+Archaic Proto-Albanian stage form : *#ˈessɑnnɑːh#
+*#ˈæssɑnnɑːh# | 64 : {h w ˈe;w ˈe;# ˈe} > {h j ˈæ;w ˈæ;# ˈæ} / __ ( [nnas,nson,-front] )* [+cont,-lat,-front] ( [nnas,nson,-front] )* [+back,+syl]
+*#ˈæssɑnnɑh# | 79 : ɑː > ɑ 
+Classical Proto-Albanian stage form : *#ˈæssɑnnɑh#
+Middle Proto-Albanian I stage form : *#ˈæssɑnnɑh#
+*#jˈassɑnnɑh# | 144 : {# ˈæ;# ˌæ;ˈæ;ˌæ} > {# j ˈa;# j ˌa;ˈa;ˌa} 
+*#jˈassɑnːɑh# | 145 : [+cor,nnas,!nlat] [+cor,+son] > [+long] ∅
+*#jˈassɑnːɑːh# | 166 : [+syl,-round] > [+long] / __ [-son] ( [+cont,-syl] [-cont,-son] ( @ )* ) #
+*#jˈassɑnːɑː# | 167 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
+Middle Proto-Albanian II stage form : *#jˈassɑnːɑː#
+*#jˈassanːaː# | 245 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#jˈassanːaː#
+*#jˈaʃʃanːaː# | 276 : s > ʃ 
+*#jˈaʃanːaː# | 292 : [-son,acont,blab,chi] > ∅ / __ [-son,acont,blab,chi]
+*#jˈaʃãnːaː# | 339 : [-cons] > [+nas] / __ [+nas,+cons]
+*#jˈaʃɐnːaː# | 340 : [+lo,-stres,-long,-round] > ɐ / __ ( @ )* [+syl]
+Late Proto-Albanian II stage form : *#jˈaʃɐnːaː#
+*#jˈaːʃɐnːaː# | 423 : [+prim] > [+long] / __ [+strid]
+Late Proto-Albanian III stage form : *#jˈaːʃɐnːaː#
+*#jˈaːʃənːaː# | 551 : {ɐ;ˌɐ} > {ə;ˌə} 
+*#jˈaːʃənːə# | 555 : [-stres,-cons,-hi,afront,alo] > ə / __ #
+Proto-Tosk-SGheg stage form : *#jˈaːʃənːə#
+*#jˈaːʃənː# | 561 : [-back,-front,-prim] > ∅ / [-prim] [+son,-syl] __ #
+*#jˈaːʃən# | 569 : [+nas,+cons] > [-long,-splng] 
+Proto-Tosk stage form : *#jˈaːʃən#
+*#jˈaʃən# | 593 : [+long] > [-long,-splng] 
+Old North Tosk stage form : *#jˈaʃən#
+Final form : *#jˈaʃən#

@@ -1,29 +1,38 @@
-Derivation file for run '../Albanian-diachrony/Albanian-cfr/APIErun'; form ID 1099:
-#sˌokʷˈos# >>> *#ɟˈak# ( GOLD : #ɟˈak#) :
-s ˌo kʷ ˈo s 
-Proto-Balkan-Indo-European stage form : *#sˌokʷˈos#
-*#sˈokʷˈos# | 49 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
-*#sˈokʷos# | 50 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
-*#sˈokʷus# | 52 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
-*#sˈɑkʷus# | 53 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
-*#sˈɑkʷuh# | 58 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
-*#ʒˈɑkʷuh# | 59 : s > ʒ / # __ [+stres] ( @ )* [+syl]
-Archaic Proto-Albanian stage form : *#ʒˈɑkʷuh#
-Classical Proto-Albanian stage form : *#ʒˈɑkʷuh#
-*#ʒˈɑkʷʊh# | 120 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ɟˈɑkʷʊh# | 128 : {# j;ʒ} > {# ɟ;ɟ} 
-Middle Proto-Albanian I stage form : *#ɟˈɑkʷʊh#
-*#ɟˈɑkʷʊ# | 167 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
-*#ɟˈɑkʷu# | 174 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian II stage form : *#ɟˈɑkʷu#
-*#ɟˈɑku# | 221 : [-son,+back] > [-lab,-round] 
-*#ɟˈaku# | 245 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#ɟˈaku#
-Late Proto-Albanian II stage form : *#ɟˈaku#
-*#ɟˈakə# | 425 : [-stres,+round,-lo] > ə / __ #
-Late Proto-Albanian III stage form : *#ɟˈakə#
-*#ɟˈak# | 435 : [-back,-front,-stres] > ∅ / __ #
-Proto-Tosk-SGheg stage form : *#ɟˈak#
-Proto-Tosk stage form : *#ɟˈak#
-Old North Tosk stage form : *#ɟˈak#
-Final form : *#ɟˈak#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 1099:
+#sˈokʷomtˈom# >>> *#kˈəndə# ( GOLD : #ɟˈakən#) :
+s ˈo kʷ o m t ˈo m 
+Proto-Balkan-Indo-European stage form : *#sˈokʷomtˈom#
+*#sˈokʷomtˈm̩# | 10 : ˈo m > ˈm̩ / __ #
+*#sˈokʷomtˈɑ# | 12 : [+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense,-lat,+cont,0distr,0delrel] 
+*#sˈokʷˈomtˈɑ# | 49 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
+*#sˈokʷˈomtɑ# | 50 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
+*#sˈɑkʷˈɑmtɑ# | 53 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
+*#ʒˈɑkʷˈɑmtɑ# | 59 : s > ʒ / # __ [+stres] ( @ )* [+syl]
+Archaic Proto-Albanian stage form : *#ʒˈɑkʷˈɑmtɑ#
+*#ʒˌɑkʷˈɑmtɑ# | 78 : [+prim] > [-prim,+syl,+son] / __ ( @ )* [+prim]
+Classical Proto-Albanian stage form : *#ʒˌɑkʷˈɑmtɑ#
+*#ʒˌɑkʷˈɑntɑ# | 91 : [+nas,-cor] > n / __ [+cor,-nas]
+*#ɟˌɑkʷˈɑntɑ# | 128 : {# j;ʒ} > {# ɟ;ɟ} 
+Middle Proto-Albanian I stage form : *#ɟˌɑkʷˈɑntɑ#
+Middle Proto-Albanian II stage form : *#ɟˌɑkʷˈɑntɑ#
+*#ɟˌɑkˈɑntɑ# | 221 : [-son,+back] > [-lab,-round] 
+*#ɟˌakˈanta# | 245 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#ɟˌakˈanta#
+*#ɟˌɐkˈanta# | 279 : [+lo,-prim,-round,+stres,-long] > [-tense,+back,-front,-cons,-lat,+cont,0delrel] / [!wfront,wlab] __ ( ( [Llat,!Lcg] ) ( [!Lback,çstrid,çcor,-cont] ( r ) ) ) [+tense,+prim]
+*#ɟɐkˈanta# | 291 : [+stres,-prim,+lo,-round,-nas,-long] > ɐ / [-back] __ [-cont,-voi] [+cont]
+*#ɟəkˈanta# | 322 : [-stres,+lo,-long] > ə / @ __ ( @ )* [+prim]
+*#ɟkˈanta# | 338 : [-stres,-cons] > ∅ / [+cons,dcor,blab,tson,nnas,llat,scont] __ [+cons,dcor,blab,tson,nnas,llat,scont] [-strid]
+*#ɟkˈãnta# | 339 : [-cons] > [+nas] / __ [+nas,+cons]
+Late Proto-Albanian II stage form : *#ɟkˈãnta#
+*#kːˈãnta# | 412 : [+cons,dcor,blab,tson,nnas,llat,scont] [+cons,dcor,blab,tson,nnas,llat,scont] > ∅ [+cons,+long,0tense]
+*#kːˈãnda# | 431 : [-cont,mlab,jfront] > [+voi] / [mlab,jfront,+nas,+cons] __
+Late Proto-Albanian III stage form : *#kːˈãnda#
+*#kːˈʌ̃nda# | 487 : [+lo,+nas,-long,-round] > [-lo,-tense,-front,+back,-cons,-lat,+cont,0delrel] 
+*#kːˈʌ̃ndə# | 555 : [-stres,-cons,-hi,afront,alo] > ə / __ #
+Proto-Tosk-SGheg stage form : *#kːˈʌ̃ndə#
+*#kːˈə̃ndə# | 556 : [+back,-round,+nas,-long] > [-lo,-back,-front,0tense,-lab,-round] 
+Proto-Tosk stage form : *#kːˈə̃ndə#
+*#kːˈəndə# | 573 : [-cons,+nas] > [-nas] 
+*#kˈəndə# | 593 : [+long] > [-long,-splng] 
+Old North Tosk stage form : *#kˈəndə#
+Final form : *#kˈəndə#

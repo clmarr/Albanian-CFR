@@ -1,11 +1,12 @@
-Derivation file for run '../Albanian-diachrony/Albanian-cfr/APIErun'; form ID 490:
-#ɡʷˈenχeχ# >>> *#zˈɛɾə# ( GOLD : #zˈəɾə#) :
-ɡʷ ˈe n χ e χ 
-*#ɡʷˈenχɑχ# | 0 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / [-cor,-son,+cont,βhi,βround] __
-*#ɡʷˈenχɑː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#ɡʷˈenχɑː#
-*#ɡʷˈenɑː# | 16 : [-cor,-son,+cont] > ∅ / __ [-cons]
-*#t͡ʃᵝ̬ˈenɑː# | 48 : [-cont,+back,+hi] > [+delrel,+strid,+distr,-hi,-back,+front,-round,-cont,+cor,+cons,0tense] / __ [-cons,+front,-lo]
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 490:
+#ɡʷenˈeχ# >>> *#zˈɛɾə# ( GOLD : #ɡɾˈua̯#) :
+ɡʷ e n ˈe χ 
+*#ɡʷenˈɑχ# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
+*#ɡʷenˈɑː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#ɡʷenˈɑː#
+*#t͡ʃᵝ̬enˈɑː# | 48 : [-cont,+back,+hi] > [+delrel,+strid,+distr,-hi,-back,+front,-round,-cont,+cor,+cons,0tense] / __ [-cons,+front,-lo]
+*#t͡ʃᵝ̬ˈenˈɑː# | 49 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
+*#t͡ʃᵝ̬ˈenɑː# | 50 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
 Archaic Proto-Albanian stage form : *#t͡ʃᵝ̬ˈenɑː#
 *#t͡ʃᵝ̬ˈenɑ# | 79 : ɑː > ɑ 
 Classical Proto-Albanian stage form : *#t͡ʃᵝ̬ˈenɑ#

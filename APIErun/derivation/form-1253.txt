@@ -1,38 +1,33 @@
-Derivation file for run '../Albanian-diachrony/Albanian-cfr/APIErun'; form ID 1253:
-#n̩lˈeːwmos# >>> *#lˠˈɔm# ( GOLD : #lˠˈɔm#) :
-n̩ l ˈeː w m o s 
-Proto-Balkan-Indo-European stage form : *#n̩lˈeːwmos#
-*#ɑlˈeːwmos# | 14 : [+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense,-lat,+cont,0distr,0delrel] 
-*#ɑlˈɑːwmos# | 51 : [+long,+front,-hi] > [-front,+back,+lo] 
-*#ɑlˈɑːwmus# | 52 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
-*#ɑlˈɑːwmuh# | 58 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
-Archaic Proto-Albanian stage form : *#ɑlˈɑːwmuh#
-*#ɐlˈɑːwmuh# | 69 : [-prim,+back,-long,-hi] > ɐ / # __ [+son,+cons] [+prim]
-*#ɐlˈɒːwmuh# | 80 : [+long,+lo] > [+round,+lab] / __ ( [-syl] )* [+syl]
-Classical Proto-Albanian stage form : *#ɐlˈɒːwmuh#
-*#ɐlˈɒːwmʊh# | 120 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ɐlˈɒwmʊh# | 131 : [+round] > [-long,-splng] / __ [+lab,+cont] [-lo]
-Middle Proto-Albanian I stage form : *#ɐlˈɒwmʊh#
-*#ɐlˈɔwmʊh# | 163 : [+round,+lo] > [-lo,-tense,-cons,-lat,+cont,0delrel] 
-*#ɐlˈɔwmʊ# | 167 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
-*#ɐlˈowmu# | 174 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian II stage form : *#ɐlˈowmu#
-*#ɐlˈoβmu# | 197 : w > β 
-*#ɐlˈowmu# | 200 : β > w / [-cons] __
-*#ɐlˈomu# | 201 : w > ∅ / [+syl,+round] __ [+son]
-*#ɐːlˈomu# | 235 : [+lo] > [+long] / # __ [+cor,+voi,anas,!acont] ( [-syl,bnas,!bcont] )* ( [-prim] ( [-syl] )* ) [+prim]
-Late Proto-Albanian I stage form : *#ɐːlˈomu#
-*#ɐːlˈɔmu# | 283 : [+syl,+round,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ɐlˈɔmu# | 289 : [-prim,-nas] > [-long,-splng] / # __
-*#ɐlˈɔ̃mu# | 339 : [-cons] > [+nas] / __ [+nas,+cons]
-Late Proto-Albanian II stage form : *#ɐlˈɔ̃mu#
-*#ɐlˠˈɔ̃mu# | 347 : l > lˠ / [-cons] ( [+cor,+cont,-lat] ) __ ( m ) [-front,+syl]
-*#lˠˈɔ̃mu# | 352 : {ɐ;ˌɐ} > {∅;∅} / # __
-*#lˠˈɔ̃mə# | 425 : [-stres,+round,-lo] > ə / __ #
-Late Proto-Albanian III stage form : *#lˠˈɔ̃mə#
-*#lˠˈɔ̃m# | 435 : [-back,-front,-stres] > ∅ / __ #
-Proto-Tosk-SGheg stage form : *#lˠˈɔ̃m#
-Proto-Tosk stage form : *#lˠˈɔ̃m#
-*#lˠˈɔm# | 573 : [-cons,+nas] > [-nas] 
-Old North Tosk stage form : *#lˠˈɔm#
-Final form : *#lˠˈɔm#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 1253:
+#lˈewdʰros# >>> *#ljˈɛdəɾ# ( GOLD : #lˈɛɾ#) :
+l ˈe w dʰ r o s 
+Proto-Balkan-Indo-European stage form : *#lˈewdʰros#
+*#lˈewdʰrus# | 52 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
+*#lˈewdʰruh# | 58 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
+Archaic Proto-Albanian stage form : *#lˈewdʰruh#
+Classical Proto-Albanian stage form : *#lˈewdʰruh#
+*#lˈɛwdʰrʊh# | 120 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian I stage form : *#lˈɛwdʰrʊh#
+*#lˈɛwdrʊh# | 135 : [+cons] > [-sg] 
+*#lˈɛwdrʊ# | 167 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
+*#lˈɛwdru# | 174 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian II stage form : *#lˈɛwdru#
+*#lˈɛβdru# | 197 : w > β 
+*#lˈɛwdru# | 200 : β > w / [-cons] __
+Late Proto-Albanian I stage form : *#lˈɛwdru#
+*#lˈɛːdru# | 268 : [+stres] w > [+long] ∅
+*#lˈɛːdɾu# | 295 : r > ɾ 
+Late Proto-Albanian II stage form : *#lˈɛːdɾu#
+*#lˈiədɾu# | 376 : [+long,-hi,-lo,-tense,+prim] ∅ > [+hi,-long,+tense,-splng,-cons,-lat,+cont,0delrel] ə
+*#lˈie̯dɾu# | 379 : [ihi,itense,+syl,afront,bback,uround] [-back,-front,-cons] > [+hi,+tense,-cons,-lat,+cont,0delrel] [-syl,+tense,afront,bback,uround,ulab,0stres,0prim,-cons,-lat,+cont,0delrel]
+*#lˈie̯dɾə# | 425 : [-stres,+round,-lo] > ə / __ #
+Late Proto-Albanian III stage form : *#lˈie̯dɾə#
+*#lˈie̯dɾ# | 435 : [-back,-front,-stres] > ∅ / __ #
+*#ljˈɛdɾ# | 464 : [-round,+hi,cprim,+stres] [-syl,-cons,-hi] > j [cprim,-tense,-cons,-lat,+cont,0delrel]/ __ [-son]
+*#ljˈɛdɾ̩# | 534 : [+cons,+son,-nas] > [+syl,-stres,-prim,+son] / [mson,mlab,mnas] __ ( [+cons] ( @ )* ) #
+Proto-Tosk-SGheg stage form : *#ljˈɛdɾ̩#
+Proto-Tosk stage form : *#ljˈɛdɾ̩#
+Old North Tosk stage form : *#ljˈɛdɾ̩#
+*#ljˈɛdəɾ̩# | 600 : ∅ > ə / __ [+cons,+syl]
+*#ljˈɛdəɾ# | 601 : [+syl,-cons] [+cons,+syl,aprim,bstres] > [aprim,bstres] [-syl,0stres,0prim]
+Final form : *#ljˈɛdəɾ#

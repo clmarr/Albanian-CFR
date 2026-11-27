@@ -56,8 +56,38 @@ $[+cons,+syl,βstres,ɣprim] [-cor,-son,+cont] > [-syl] [+syl,+lo,-hi,-round,+ba
 $DIACLEA CORRECTION A2.CLXXI.Ra RH > ra before syllabic R goes to ri, ru etc., syllabic R + laryngeal goes to ra before coronal or palatal obstruents.  Thus, bleeds, and counterbled by, DV1738~2.3A1. Evidence: rrënjë, rrëzë; bredh, breshtë, dredhë, dredhëz; shtrat; krah, grerë; rrush (indirectly); krat; grah; rrah; plas
 [+cor,+syl,-nas,βstres,ɣprim] [+cont,-son,-cor] > [-syl] [βstres,ɣprim,+back,+lo,-round,-lab,-front,-hi,-strid,+son,+tense,+voi] / __ [-son,-lab]
 
-$DIACLEA CORRECTION A2.CLXXI.run rH > ru before n (grurë, grynjë, rrunjë). Not with h3 (angurrë). Bleeds .uR, but not for mlh2nieh2 > myjë, so only for rH. 
+$DIACLEA CORRECTION D3.XV.VWNC desyllabification of N in VW __ C . Bleeds DV1738~2.3.C7&C8
+[+nas] > [-syl] / [+syl] [-syl,-cons] __ [+cons]
+
+
+$DIACLEA CORRECTION A2.CLXXI.run rH > ru before n (grurë, grynjë, rrunjë). Not with h3 (angurrë). 
+	$ Bleeds .uR, but not for mlh2nieh2 > myjë, so only for rH. 
+	$ Bleeds DV1738~2.3D2 -- wL̥T > uLT
 {r̩ x;ˌr̩ x;ˈr̩ x;r̩ χ;ˌr̩ χ;ˈr̩ χ} > {r u;r ˌu;r ˈu;r u;r ˌu;r ˈu} / __ n
+
+$DV1738~2.3D2 -- wL̥T > uLT
+$the rule formalism is expressed somewhat verbosely here to preserve any stress. 
+$FORMERLY : w [+cons,+syl,βstres,ɣprim] > [+syl,βstres,ɣprim] [-syl] / __ [-son]
+$DIACLEA CORRECTION D3.XV $DV1738~2.3D2 -- wL̥T > uLT consolidated with loss of w, also broadened to occur before any non-syllabic. 
+w [+cons,+syl,βstres,ɣprim] > [+syl,βstres,ɣprim] [-syl] / __ [-syl]
+
+
+$ DIACLEA CORRECTION A2.CLXXIX -- final ˈom to ˈm̩ before stress retractions in pre-APA, feeding m̩ > a
+ˈo m > ˈm̩ / __ #
+
+
+$DV1738~2.3C4 -- *h2 and *h3 become *a before syllabic resonants. Reformulated here so that stress is preserved and the resonants lose resonance in a single rule. 
+$this may actually be multiple phenomena, with a later *o created by this rule or other phenommena involving h3 later merging to *a, but it's handled as one phenomenon by De Vaan 2018 it seems. It is actually simpler to let h3 pass to *o here and then become *a via 2.3C1 here though, so that's what this cascade does. 
+$maximally faithful form without doing this would be: [+back,+cont] [+syl,+cons,βstres,ɣprim] > [+lo,-hi,-round,+tense,+voi,-strid,βstres,ɣprim] [-syl]
+$based on the case of arë "field" given as an example, it seems this is not intended to be bled by DV2.3A1, so it is placed before it. 
+[+back,+cont,+cons,ʊhi,ʊround] [+syl,+cons,βstres,ɣprim] > [βstres,ɣprim,+tense,+voi,-strid,-hi,-ʊlo] [-syl]
+
+
+$DV1738~2.3.C7&C8 -- resonant nasals become a (really ɑ). Formulated more verbosely with feature matrices here so as to preserve existing stress. Bled by C4
+[+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense]
+
+$DIACLEA CORRECTION A1.LX A1.LX Hamp's h4 > x initially, before primary stress
+ħ > q s / # __ [+prim]
 
 $DV1738~2.3C3 -- "*a < RHV" -- not sure I interpreted this right, he gives pare "first" as example; given the etymology in pr̩-h2-e/o I think he rather is intending for the R to pass to aR (...?), rather than it all to be absorbed into an *a which would be the literal interpretation of "RHV > a" by the system. 
 $ this needs to be before 2.3A2 in order to get this effect for parë "first", so that is implemented. (also likely necessary to come before  the H-loss aspect of 2.3B1, 2.3C1, 2.3C2, 2.3E2 and 2.3F1, but this aspect of each will probably instead be handled by 1746.K4) 
@@ -66,29 +96,9 @@ $ 8/9/23 -- De Vaan confirms his
 ∅ > ɑ / __ [+cons,+syl] [-cor,-son,+cont] [+syl] 
 ɑ [+cons,+syl,βstres,ɣprim] > [βstres,ɣprim] [-syl] 
 
-$DV1738~2.3C4 -- *h2 and *h3 become *a before syllabic resonants. Reformulated here so that stress is preserved and the resonants lose resonance in a single rule. 
-$this may actually be multiple phenomena, with a later *o created by this rule or other phenommena involving h3 later merging to *a, but it's handled as one phenomenon by De Vaan 2018 it seems. It is actually simpler to let h3 pass to *o here and then become *a via 2.3C1 here though, so that's what this cascade does. 
-$maximally faithful form without doing this would be: [+back,+cont] [+syl,+cons,βstres,ɣprim] > [+lo,-hi,-round,+tense,+voi,-strid,βstres,ɣprim] [-syl]
-$based on the case of arë "field" given as an example, it seems this is not intended to be bled by DV2.3A1, so it is placed before it. 
-[+back,+cont,+cons,ʊhi,ʊround] [+syl,+cons,βstres,ɣprim] > [βstres,ɣprim,+tense,+voi,-strid,-hi,-ʊlo] [-syl]
 
-$DIACLEA CORRECTION D3.XV.VWNC desyllabification of N in VW __ C . Bleeds DV1738~2.3.C7&C8
-[+nas] > [-syl] / [+syl] [-syl,-cons] __ [+cons]
 
-$DV1738~2.3D2 -- wL̥T > uLT
-$the rule formalism is expressed somewhat verbosely here to preserve any stress. 
-$FORMERLY : w [+cons,+syl,βstres,ɣprim] > [+syl,βstres,ɣprim] [-syl] / __ [-son]
-$DIACLEA CORRECTION D3.XV $DV1738~2.3D2 -- wL̥T > uLT consolidated with loss of w, also broadened to occur before any non-syllabic. 
-w [+cons,+syl,βstres,ɣprim] > [+syl,βstres,ɣprim] [-syl] / __ [-syl]
 
-$ DIACLEA CORRECTION A2.CLXXIX -- final ˈom to ˈm̩ before stress retractions in pre-APA, feeding m̩ > a
-ˈo m > ˈm̩ / __ #
-
-$DV1738~2.3.C7&C8 -- resonant nasals become a (really ɑ). Formulated more verbosely with feature matrices here so as to preserve existing stress. TODO check formulation for errors.
-[+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense]
-
-$DIACLEA CORRECTION A1.LX A1.LX Hamp's h4 > x initially, before primary stress
-ħ > q s / # __ [+prim]
 
 $PREVOCALIC LARYNGEAL EFFACEMENT: per general understanding of laryngeal behavior in late PIE as it differentiated (but which is generally understood to be all IE except Anatolian?), prevocalic laryngeals are now effaced.
 $This is implicit in (and thus implements aspects of) the rules DV2.3B1 (actually in this case it's the whole rule), DV2.3C1, DV2.3C2 (the other aspect being the abovehandled laryngeal vowel-coloring), 2.3E2, 2.3F1, 2.3J2 (the rest handled by laryngeal vowel-coloring), 2.3K2 (as above) 
@@ -156,14 +166,14 @@ $DIACLEA CORRECTION D4.VIII DV1745~4.3D2: the #ɟʰ > #d rule inverted, since we
 $DIACLEA CORRECTION A2.CLXXV pre-APA deletion of auslaut high vowels after intervocalic obstruents. Tentatively placed to not bleed labiodorsal palatalization. Not fed by A1.XXXXVI, also counterfed b y A1.XXXXVIII.cs
 [+hi,-stres,-long] > ∅ / [+syl] (@)* [-cons] [-son] __ #
 
-$DIACLEA CORRECTION C2.VII lengthening via DV2.3G3.I limited to if the s was before a sonorant consonant. Unrounding of ɒ̄ before n comes later, and moved to before rs rule, and doesn't happen before n [dhënë, parë]. Dyllë, yll, duar, dorë, kuar... 
+$DIACLEA CORRECTION C2.VIX lengthening via DV2.3G3.I limited to if the s was before a sonorant consonant. Unrounding of ɒ̄ before n comes later, and moved to before rs rule, and doesn't happen before n [dhënë, parë]. Dyllë, yll, duar, dorë, kuar... 
 $DV2.3G3.I -as- and -es- ultimately to -ā- (really ɑː) before l, n, or r. 
 $This can be handled as s-effacement with compensatory vowel lengthening here, as there is a later ē > ā shift (DV2.3G3.II) 
 $merged in: 2.3I2 ~ PIE *-us- > ū / __ {l,r} 
 	$ C2.VII.rs -- also in RsC $-lsc t͡ʃᵝelsc͡çˈoːmɑ -} sul-em ; not just ls -- velso > vjell $ -rsC : ? : kʷˈeːrsneχ -} sorrë ; not just rs -- ɟʰersos > djerr
 
 [+syl,-cons] > [+long] / __ {s [+cor,+son,-nas];[+cons,+son,-nas] s [+cons]}
-	$ C2.VII.ds -- also in ds and dk₁: c͡çɑnˈids -} theri , pˈedsi -} posh, p'edsiteros :} poshtër, perhaps bythë < bʰudʰ-k₁eh₂, h₁engʰrodʰ-scoh₂ > ngredh, ɟʰedscoh₂ > doh "shit". D assimilates before prevocalic s, but deletes otherwise. Only d itself assimiates -- not others. Not dʰ [ bʰudʰsā > budhë], not ɟ [dʰrāɟsa-edʰjā > dredhëz],  not ɢ -- sagsos > gjah, sagsonioh₂ > gjuaj... 
+	$ C2.XIX.ds -- also in ds and dk₁: c͡çɑnˈids -} theri , pˈedsi -} posh, p'edsiteros :} poshtër, perhaps bythë < bʰudʰ-k₁eh₂, h₁engʰrodʰ-scoh₂ > ngredh, ɟʰedscoh₂ > doh "shit". D assimilates before prevocalic s, but deletes otherwise. Only d itself assimiates -- not others. Not dʰ [ bʰudʰsā > budhë], not ɟ [dʰrāɟsa-edʰjā > dredhëz],  not ɢ -- sagsos > gjah, sagsonioh₂ > gjuaj... 
 	$ NOV 26 '26 fix -- does not lengthen /a/!  --- rrah [radʰscoχ > rrah] , ladsata > lashtë etc. Otherwise, deletion still occurs even if lengthening doesn't 
 		$ḱh₃nids > caníds > thëri; ǵʰédscoh₂ > dedscō > doh 
 		$ pedsi  > pˈēssi > posh , poshtër
@@ -913,7 +923,7 @@ $A2.LXXXIII.eu intersonorant e rounding, coalescence with w/β--  VRˈɛW(V)r/l(
 	$ elɛːwˈaːnioː > ɛlˈɛwɔɲu > lyej
 	$ terebˈella > *tɛrˈɛβɛlːa > tryelë 
 	$ trˈabeza > *trˈeβɛza > tryezë 
-	$ needs to be before intersonorant continuant: not brˈɛwnd͡ʒʊ > brez, lɛwdru > ler, trɛwdu > tredh, etc. 
+	$ needs to be before intersonorant continuant: not brˈɛwnd͡ʒʊ > brez, lɛwdru > ler (*lyer), trɛwdu > tredh, etc. 
 [-hi,-lo,+front,+prim] [+cont,+lab,βcons,-βson] > [+round,+lab,-lo,-tense,+long] ∅ / [+son,+cons] __ ([-stres]) [+voi,+cons,+cont] [-cons]
 
 

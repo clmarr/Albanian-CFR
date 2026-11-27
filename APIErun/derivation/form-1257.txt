@@ -1,33 +1,35 @@
-Derivation file for run '../Albanian-diachrony/Albanian-cfr/APIErun'; form ID 1257:
-#xenˈl̩blˈos# >>> *#mbulˠ# ( GOLD : #nˈulˠə#) :
-x e n ˈl̩ b l ˈo s 
-Proto-Balkan-Indo-European stage form : *#xenˈl̩blˈos#
-*#enˈl̩blˈos# | 16 : [-cor,-son,+cont] > ∅ / __ [-cons]
-*#enˈl̩blos# | 50 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
-*#enˈl̩blus# | 52 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
-*#enˈl̩bluh# | 58 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
-Archaic Proto-Albanian stage form : *#enˈl̩bluh#
-Classical Proto-Albanian stage form : *#enˈl̩bluh#
-*#ɛnˈl̩blʊh# | 120 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian I stage form : *#ɛnˈl̩blʊh#
-*#ɛnːblʊh# | 145 : [+cor,nnas,!nlat] [+cor,+son] > [+long] ∅
-*#ɛnːblʊ# | 167 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
-*#ɛnːblu# | 174 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian II stage form : *#ɛnːblu#
-*#nːblu# | 236 : [-prim,-long,-cons] > ∅ / # __
-*#ənːblu# | 238 : ∅ > ə / # __ [+son,+cons] [+cons,nnas,nson]
-Late Proto-Albanian I stage form : *#ənːblu#
-*#ə̃nːblu# | 339 : [-cons] > [+nas] / __ [+nas,+cons]
-Late Proto-Albanian II stage form : *#ə̃nːblu#
-*#ə̃nːblə# | 425 : [-stres,+round,-lo] > ə / __ #
-Late Proto-Albanian III stage form : *#ə̃nːblə#
-*#ə̃nːbl# | 435 : [-back,-front,-stres] > ∅ / __ #
-*#ə̃mbl# | 495 : {ɾ̃ b;ɾ̃ p;ɾ̃ d;ɾ̃ t;ɾ̃ ɟ;ɾ̃ c;ɾ̃ ɡ;n b;n p;n d;n t;n ɟ;n c;n ɡ;nː b;nː p;nː d;nː t;nː ɟ;nː c;nː ɡ;m b;m p;ɲ ɟ;ɲ c;ŋ ɡ;ŋ k;ŋ ɟ;ŋ c} > {m b;m b;n d;n d;ɲ ɟ;ɲ ɟ;ŋ ɡ;m b;m b;n d;n d;ɲ ɟ;ɲ ɟ;ŋ ɡ;m b;m b;n d;n d;ɲ ɟ;ɲ ɟ;ŋ ɡ;m b;m b;ɲ ɟ;ɲ ɟ;ŋ ɡ;ŋ ɡ;ɲ ɟ;ɲ ɟ} 
-*#ə̃mbl̩# | 535 : [+cons,+son,-nas] > [+syl,-stres,-prim,+son] / [-son] __ ( [+cons] ( @ )* ) #
-*#ə̃mbulˠ# | 546 : [+lat,+syl] > u lˠ/ [+lab,+cont,-hi] ( [+cons] ) __ #
-Proto-Tosk-SGheg stage form : *#ə̃mbulˠ#
-Proto-Tosk stage form : *#ə̃mbulˠ#
-*#əmbulˠ# | 570 : [-prim,-cons] > [-nas] 
-*#mbulˠ# | 581 : [-prim,-round,-cons] > ∅ / # __ [+nas]
-Old North Tosk stage form : *#mbulˠ#
-Final form : *#mbulˠ#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 1257:
+#ɡʷl̩χˈenteχ# >>> *#ɡlˠˈənə# ( GOLD : #lˈəndə#) :
+ɡʷ l̩ χ ˈe n t e χ 
+*#ɡʷl̩χˈɑnteχ# | 0 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / [-cor,-son,+cont,βhi,βround] __
+*#ɡʷl̩χˈɑntɑχ# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
+*#ɡʷl̩χˈɑntɑː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#ɡʷl̩χˈɑntɑː#
+*#ɡʷɑl̩χˈɑntɑː# | 14 : ∅ > ɑ / __ [+cons,+syl] [-cor,-son,+cont] [+syl]
+*#ɡʷɑlχˈɑntɑː# | 15 : ɑ [+cons,+syl,βstres,ɣprim] > [βstres,ɣprim] [-syl,0stres,0prim]
+*#ɡʷɑlˈɑntɑː# | 16 : [-cor,-son,+cont] > ∅ / __ [-cons]
+*#ɡʷɑlˈɑnnɑː# | 61 : t > n / n __ [+lo] ( [-syl] )* #
+Archaic Proto-Albanian stage form : *#ɡʷɑlˈɑnnɑː#
+*#ɡʷɑlˈɑnnɑ# | 79 : ɑː > ɑ 
+Classical Proto-Albanian stage form : *#ɡʷɑlˈɑnnɑ#
+Middle Proto-Albanian I stage form : *#ɡʷɑlˈɑnnɑ#
+*#ɡʷɑlˈɑnːɑ# | 145 : [+cor,nnas,!nlat] [+cor,+son] > [+long] ∅
+Middle Proto-Albanian II stage form : *#ɡʷɑlˈɑnːɑ#
+*#ɡɑlˈɑnːɑ# | 221 : [-son,+back] > [-lab,-round] 
+*#ɡalˈanːa# | 245 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#ɡalˈanːa#
+*#ɡəlˈanːa# | 322 : [-stres,+lo,-long] > ə / @ __ ( @ )* [+prim]
+*#ɡəlˈãnːa# | 339 : [-cons] > [+nas] / __ [+nas,+cons]
+Late Proto-Albanian II stage form : *#ɡəlˈãnːa#
+*#ɡəlˠˈãnːa# | 351 : l > lˠ / [-cons] __ [+lo]
+Late Proto-Albanian III stage form : *#ɡəlˠˈãnːa#
+*#ɡəlˠˈʌ̃nːa# | 487 : [+lo,+nas,-long,-round] > [-lo,-tense,-front,+back,-cons,-lat,+cont,0delrel] 
+*#ɡəlˠˈʌ̃nːə# | 555 : [-stres,-cons,-hi,afront,alo] > ə / __ #
+Proto-Tosk-SGheg stage form : *#ɡəlˠˈʌ̃nːə#
+*#ɡəlˠˈə̃nːə# | 556 : [+back,-round,+nas,-long] > [-lo,-back,-front,0tense,-lab,-round] 
+*#ɡəlˠˈə̃nə# | 569 : [+nas,+cons] > [-long,-splng] 
+Proto-Tosk stage form : *#ɡəlˠˈə̃nə#
+*#ɡəlˠˈənə# | 573 : [-cons,+nas] > [-nas] 
+Old North Tosk stage form : *#ɡəlˠˈənə#
+*#ɡlˠˈənə# | 597 : ə > ∅ / # [+back,-cont] __ [+lat] [-cons]
+Final form : *#ɡlˠˈənə#

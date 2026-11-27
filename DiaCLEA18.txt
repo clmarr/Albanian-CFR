@@ -131,6 +131,12 @@ $DIACLEA CORRECTION C1B.XXIV -- pre-APA intervocalic glide deletion doesn't occu
 $DIACLEA CORRECTION A2.CLXXI.Ri2 remaining r > ir if tonic else ri. Counterfeeds sr > r rule
 {r̩;ˌr̩;ˈr̩} > {r i;r ˌi;ˈi r}
 
+$DIACLEA CORRECTION A2.CLXXXIII -- PIE ew to ēw before HC 
+[-round,+syl] > [+long] / __ w [+cont,-son,-cor] [-syl]
+
+$ DIACLEA CORRECTION A1.LXII deletion of laryngeals in V resonant __ coronal. Bleeds vocalization to a in A1.XXXXVII. Affected: shaj, çaj, shlligë, myjë, diel, zorrë, angurrë, dash, kashtë [various cluster phenomena fed]. 
+[+cont,-son,-cor] > ∅ / [+syl] [+son,+cons] __ [+cor] 
+
 $DIACLEA CORRECTION A1.XXXXVII vocalization of remaining laryngeals, except for medial x which is deleted, and all initial laryngeals, which are all deleted.
 $DIACLEA CORRECTION A1.LIII pre-APA #wr- > #r-. Merged into initial laryngeal losses.
 h > ∅ / [+syl] (@)* __
@@ -179,9 +185,9 @@ $DIACLEA CORRECTION C2.VIX lengthening via DV2.3G3.I limited to if the s was bef
 $DV2.3G3.I -as- and -es- ultimately to -ā- (really ɑː) before l, n, or r. 
 $This can be handled as s-effacement with compensatory vowel lengthening here, as there is a later ē > ā shift (DV2.3G3.II) 
 $merged in: 2.3I2 ~ PIE *-us- > ū / __ {l,r} 
-	$ C2.VII.rs -- also in RsC $-lsc t͡ʃᵝelsc͡çˈoːmɑ -} sul-em ; not just ls -- velso > vjell $ -rsC : ? : kʷˈeːrsneχ -} sorrë ; not just rs -- ɟʰersos > djerr
+	$ C2.VII.rs -- also in RsC $-lsc t͡ʃᵝelsc͡çˈoːmɑ -} sul-em ; not just ls without following consonant  -- velso > vjell $ -rsC : ? : kʷˈeːrsneχ -} sorrë ; not just rs -- ɟʰersos > djerr -- set aside. Only "lengthenings" here concern e after labials -- kʷersneh₂ > kwērs- sorrë ; mersenos > mērsnu > morr. Likely motivated by prior labialǃ 
 
-[+syl,-cons] > [+long] / __ {s [+cor,+son,-nas];[+cons,+son,-nas] s [+cons]}
+[+syl,-cons] > [+long] / __ s [+cor,+son,-nas]
 	$ C2.XIX.ds -- also in ds and dk₁: c͡çɑnˈids -} theri , pˈedsi -} posh, p'edsiteros :} poshtër, perhaps bythë < bʰudʰ-k₁eh₂, h₁engʰrodʰ-scoh₂ > ngredh, ɟʰedscoh₂ > doh "shit". D assimilates before prevocalic s, but deletes otherwise. Only d itself assimiates -- not others. Not dʰ [ bʰudʰsā > budhë], not ɟ [dʰrāɟsa-edʰjā > dredhëz],  not ɢ -- sagsos > gjah, sagsonioh₂ > gjuaj... 
 	$ NOV 26 '26 fix -- does not lengthen /a/!  --- rrah [radʰscoχ > rrah] , ladsata > lashtë etc. Otherwise, deletion still occurs even if lengthening doesn't 
 		$ḱh₃nids > caníds > thëri; ǵʰédscoh₂ > dedscō > doh 

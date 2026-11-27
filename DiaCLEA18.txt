@@ -75,6 +75,27 @@ w [+cons,+syl,βstres,ɣprim] > [+syl,βstres,ɣprim] [-syl] / __ [-syl]
 $ DIACLEA CORRECTION A2.CLXXIX -- final ˈom to ˈm̩ before stress retractions in pre-APA, feeding m̩ > a
 ˈo m > ˈm̩ / __ #
 
+$ DIACLEA CORRECTION A2.CLXXXII -- h1 to h fairly early in descent from PIE. Effectively bleeds new version of DV1738~2.3C3  under C3B.XXXI
+x > h
+
+$DV1738~2.3C3 -- "*a < RHV" -- not sure I interpreted this right, he gives pare "first" as example; given the etymology in pr̩-h2-e/o I think he rather is intending for the R to pass to aR (...?), rather than it all to be absorbed into an *a which would be the literal interpretation of "RHV > a" by the system. 
+$ this needs to be before 2.3A2 in order to get this effect for parë "first", so that is implemented. (also likely necessary to come before  the H-loss aspect of 2.3B1, 2.3C1, 2.3C2, 2.3E2 and 2.3F1, but this aspect of each will probably instead be handled by 1746.K4) 
+$ Formulated so as to preserve maximal stress
+$ 8/9/23 -- De Vaan confirms this former version below: 
+$∅ > ɑ / __ [+cons,+syl] [-cor,-son,+cont] [+syl] 
+$ɑ [+cons,+syl,βstres,ɣprim] > [βstres,ɣprim] [-syl] 
+	$ DIACLEA CORRECTION C3B.XXXI -- only applies before high vocoids, not after high elements. 
+		$prh₂-wo- > parë "first"
+		$h₂r̩h₃wereh₂ (cf. Armenian arawr "plow") > arë; Arbër?
+		$Fed by gliding, sees thru n: *dissr̩h₃neoh₂ > dissr̩xʷnjō > dissarnjō > çaj; srh₃neoh₂ > shaj, ml̩h₃nu > mal
+		$ these are some of the few (often tentative) etyma this rule can be justified for. Otherwise it might better be discarded. Not triggered by h₁, which by C3B.XXI has lost back articulation. 
+{r̩;ˌr̩;ˈr̩;l̩;ˌl̩;ˈl̩} > {ɑ r;ˌɑ r;ˈɑ r;ɑ l;ˌɑ l;ˈɑ l} / [-hi] __ [+back,+cont,-son] (n) [+hi,-cons]
+
+$DIACLEA CORRECTION A2.CLXXI.uR R > uR after labials if followed by non-nasal back or labial segment. Active class here is p, b, h2, h3, o, ɑ. Bled by C3B.XXXI. A nasal can intervene -- ɡʷˌr̩mˈodʰjos > gurmaz; kʷl̩nˈoː > kul  $ reworked November '26. before then -- , if not bled by .Ra.  31 cases (tho some are #w-, so covered by D3.XV), bleeding by .Ra in at least 7. 8 cases where this bleeds DV1738~2.3C3 -- RHV > aRHV. Also occurs finally: kʷr̩ > kur. 
+		$ earlier version: {r̩;ˌr̩;ˈr̩;l̩;ˌl̩;ˈl̩} > {u r;ˌu r;ˈu r;u l;ˌu l;ˈu l} / [-syl,+lab] __
+{r̩;ˌr̩;ˈr̩;l̩;ˌl̩;ˈl̩} > {u r;ˌu r;ˈu r;u l;ˌu l;ˈu l} / [+lab] __ (( [+nas] ) ( [-cor,-son,+cont] ) [oback,!oant,-nas,-cor] (@)*) #
+		$ A2.CLXXI.buR special case between bʰ and coronals: burrë, burtë, burdhë 
+{r̩;ˌr̩;ˈr̩;l̩;ˌl̩;ˈl̩} > {u r;ˌu r;ˈu r;u l;ˌu l;ˈu l} / bʰ __ [+cor]
 
 $DV1738~2.3C4 -- *h2 and *h3 become *a before syllabic resonants. Reformulated here so that stress is preserved and the resonants lose resonance in a single rule. 
 $this may actually be multiple phenomena, with a later *o created by this rule or other phenommena involving h3 later merging to *a, but it's handled as one phenomenon by De Vaan 2018 it seems. It is actually simpler to let h3 pass to *o here and then become *a via 2.3C1 here though, so that's what this cascade does. 
@@ -89,24 +110,6 @@ $DV1738~2.3.C7&C8 -- resonant nasals become a (really ɑ). Formulated more verbo
 $DIACLEA CORRECTION A1.LX A1.LX Hamp's h4 > x initially, before primary stress
 ħ > q s / # __ [+prim]
 
-$ DIACLEA CORRECTION A2.CLXXXII -- h1 to h fairly early in descent from PIE. Effectively bleeds new version of DV1738~2.3C3  under C3B.XXXI
-x > h
-
-$DV1738~2.3C3 -- "*a < RHV" -- not sure I interpreted this right, he gives pare "first" as example; given the etymology in pr̩-h2-e/o I think he rather is intending for the R to pass to aR (...?), rather than it all to be absorbed into an *a which would be the literal interpretation of "RHV > a" by the system. 
-$ this needs to be before 2.3A2 in order to get this effect for parë "first", so that is implemented. (also likely necessary to come before  the H-loss aspect of 2.3B1, 2.3C1, 2.3C2, 2.3E2 and 2.3F1, but this aspect of each will probably instead be handled by 1746.K4) 
-$ Formulated so as to preserve maximal stress
-$ 8/9/23 -- De Vaan confirms this former version below: 
-$∅ > ɑ / __ [+cons,+syl] [-cor,-son,+cont] [+syl] 
-$ɑ [+cons,+syl,βstres,ɣprim] > [βstres,ɣprim] [-syl] 
-	$ DIACLEA CORRECTION C3B.XXXI -- only applies before high vocoids. 
-		$prh₂-wo- > parë "first"
-		$h₂r̩h₃wereh₂ (cf. Armenian arawr "plow") > arë; Arbër?
-		$Fed by gliding, sees thru n: *dissr̩h₃neoh₂ > dissr̩xʷnjō > dissarnjō > çaj; srh₃neoh₂ > shaj, ml̩h₃nu > mal
-		$ these are some of the few (often tentative) etyma this rule can be justified for. Otherwise it might better be discarded. Not triggered by h₁, which by C3B.XXI has lost back articulation. 
-{r̩;ˌr̩;ˈr̩;l̩;ˌl̩;ˈl̩} > {a r;ˌa r;ˈa r;a l;ˌa l;ˈa l} / __ [+back,+cont,-son] (n) [+hi,-cons]
-
-
-
 
 
 $PREVOCALIC LARYNGEAL EFFACEMENT: per general understanding of laryngeal behavior in late PIE as it differentiated (but which is generally understood to be all IE except Anatolian?), prevocalic laryngeals are now effaced.
@@ -119,8 +122,6 @@ ${r̩;ˌr̩;ˈr̩} > {r i;r ˌi;r ˈi}
 $DIACLEA CORRECTION.CLXXI.Ri R̩ > ri after (non-palatal?) stops, if before coronal or palatal obstruent or nasal, with mismatched voicing. Bleeds .uR 
 {r̩;ˌr̩;ˈr̩;l̩;ˌl̩;ˈl̩} > {r iː;r ˌiː;r ˈiː;l iː;l ˌiː;l ˈiː} / [-cont,avoi] __ [mnas,mson,+cons,-back,-avoi]
 
-$DIACLEA CORRECTION A2.CLXXI.uR R > uR after labials, if not bled by .Ra.  31 cases (tho some are #w-, so covered by D3.XV), bleeding by .Ra in at least 7. 8 cases where this bleeds DV1738~2.3C3 -- RHV > aRHV. 
-{r̩;ˌr̩;ˈr̩;l̩;ˌl̩;ˈl̩} > {u r;ˌu r;ˈu r;u l;ˌu l;ˈu l} / [-syl,+lab] __
 
 
 $DV4.3Q1 & Q2 : intervocalic glides effaced. As pertains to /w/, I infer that this naturally competes with its frication rule (DV4.3L1), and that this one is intended if anything to have priority ,based on the example provided in ve "widow" < *h¹u̯idhʰ1eu̯eh²

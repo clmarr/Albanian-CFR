@@ -36,8 +36,8 @@ e > i / __ [+back,+syl]
 $ formation prior to 8/5/2023 was: {[+cons];[+hi]} > {[-syl];[-syl]} / [+syl] __
 $ however this had to be changed to sidestep then-current issue in DiaSim. TODO consider restoring when this is resolved. First part SUPPRESSED. Unnecessary 
 $[+cons] > [-syl] / [+syl] __
-[+hi] > [-syl] / [+syl] __
-[+hi] > [-syl] / __ [+syl] 
+[+hi,-prim] > [-syl] / [+syl] __
+[+hi,-prim] > [-syl] / __ [+syl] 
 
 $Per general understanding of laryngeal behavior, laryngeals efface and lengthen prior vowels (after coloring them) when before consonants or the word boundary. This is touched upon in various DV'18 rules as an aspect, with each rule effectively handling the effacement of hte laryngeal and the ensuing prior vowel lengthening separately in parallel: 2.3E, 2.3G1, 2.3G2, 2.3H1, 2.3I1 -- but inspection of all the examples given show that while this is not explicated, all these VH cases are VHC or VH#, which is in line with the broad understanding of how this phenomenon occured across most core IE branches. 
 $rules that are essentially accomplished here: the *iH > *i: aspect of 2.3E, 2.3F2 (fed by laryngeal vowel coloring), 2.3G1's eh1 > ē aspecet, 2.3H1's oH and eh3 aspects (the latter fed by laryngeal vowel coloring)
@@ -147,9 +147,9 @@ $DIACLEA CORRECTION C1A.XXI DV4.3J3 ɟʰw rule expanded to general palatal + w> 
 [+front,-cont] w > [-front,+back,+lab,+round] j / # ((@)* [-syl]) __
 
 $DV1745~4.3D2: the dimer/dore/derr rule. OG: ɟʰ > d / # __
-$DIACLEA CORRECTION D4.VIII DV1745~4.3D2: the #ɟʰ > #d rule inverted, since we also seem to see ɟʰs > ds. Instead it is ɟʰ > ɟ medially before a vocoid, and otherwise to dʰ. 
+$DIACLEA CORRECTION D4.VIII DV1745~4.3D2: the #ɟʰ > #d rule inverted, since we also seem to see ɟʰs > ds. Instead it is ɟʰ > ɟ medially before a vocoid, and otherwise to d. To d, not dʰ-- behaves like d, not dʰ -- rrah not rrath. 
 ɟʰ > ɟ / @ __ [-cons]
-ɟʰ > dʰ
+ɟʰ > d
 
 
 
@@ -163,9 +163,14 @@ $merged in: 2.3I2 ~ PIE *-us- > ū / __ {l,r}
 	$ C2.VII.rs -- also in RsC $-lsc t͡ʃᵝelsc͡çˈoːmɑ -} sul-em ; not just ls -- velso > vjell $ -rsC : ? : kʷˈeːrsneχ -} sorrë ; not just rs -- ɟʰersos > djerr
 
 [+syl,-cons] > [+long] / __ {s [+cor,+son,-nas];[+cons,+son,-nas] s [+cons]}
-	$ C2.VII.ds -- also in ds and dk₁: c͡çɑnˈids -} theri , pˈedsi -} posh, p'edsiteros :} poshtër, perhaps bythë < bʰudʰ-k₁eh₂, h₁engʰrodʰ-scoh₂ > ngredh, ɟʰedscoh₂ > doh "shit". D assimilates before prevocalic s, but deletes otherwise
-[+syl,-cons] [+voi,-cont] > [+long] s / @ __  [-voi,sstrid,-sfront] [+syl]
-[+syl,-cons] [+voi,-cont] > [+long] ∅ / @ __  [-voi,sstrid,-sfront] 
+	$ C2.VII.ds -- also in ds and dk₁: c͡çɑnˈids -} theri , pˈedsi -} posh, p'edsiteros :} poshtër, perhaps bythë < bʰudʰ-k₁eh₂, h₁engʰrodʰ-scoh₂ > ngredh, ɟʰedscoh₂ > doh "shit". D assimilates before prevocalic s, but deletes otherwise. Only d itself assimiates -- not others. Not dʰ [ bʰudʰsā > budhë], not ɟ [dʰrāɟsa-edʰjā > dredhëz],  not ɢ -- sagsos > gjah, sagsonioh₂ > gjuaj... 
+	$ NOV 26 '26 fix -- does not lengthen /a/!  --- rrah [radʰscoχ > rrah] , ladsata > lashtë etc. Otherwise, deletion still occurs even if lengthening doesn't 
+		$ḱh₃nids > caníds > thëri; ǵʰédscoh₂ > dedscō > doh 
+		$ pedsi  > pˈēssi > posh , poshtër
+			$ exceptionː xsentods > ... >  është? 
+[+syl,-cons,-lo] > [+long] / __ d [-voi,sstrid,-sfront]
+d > s / @ [+syl,-cons] __  [-voi,sstrid,-sfront] [+syl]
+d > ∅ / @ [+syl,-cons] __  [-voi,sstrid,-sfront] 
 
 $DIACLEA CORRECTION A1.XXXXVIII.cs -- before rest of A1.XXXXVIII, which would counterfeed it, intervocalic c/ɟ s > c/ɟ after unround consonants [djath, dredh, etc.], > ss after round consonants [push]. 
 [+front,-cont] > s / [+round] __ s
@@ -196,7 +201,7 @@ $DIACLEA CORRECTION C1B.XXII -- DV4.3G2 only applies across tonic.
 $DIACLEA CORRECTION B2.XXIV -- DV4.3G2 moved to before TsC > ssC, which bleeds it. {Along with many other pre-APA relocdations I haven't explicated, see summer '26 logs.}. Also moved to before DV4.3Q5 which also counterbleeds it. Also moved to before stress retraction off of o, which counterfeeds it for gjysh.
 $DIACLEA CORRECTION C3B.XXVII -- Kortland's s > θ dissimilation rule restricted to cases of initial s separated from the next only by back continuants including a stressed vowel. -- sˈɑwsnjoː > thaj , sˈuːs  >thi 
 $DIACLEA CORRECTION D3.XV -- Og had s > c͡ç via this rule, changed to t͡s per D3.XV, cutting out the "middle man" 
-s > t͡s / __ ( [+back,+cont] )* [+prim,+back] ( [+back,+cont] )* s
+s > t͡s / # __ ( [+back,+cont] )* [+prim,+back] ( [+back,+cont] )* s
 
 $DIACLEA CORRECTION D3.XVII -- DV3.3A3 suppressed as it is handled by A1.IL; DV4.3Q5 merged into DV2.3G3.I/C2.VII, with no lengthening for consonants. Lengthening now occurs across coronasl too 
 $DV4.3Q5 -- s effaced before l,m,n,r -- so, sonorant consonants. Not if syllabic -- e.g. shtërpij.
@@ -322,7 +327,8 @@ $ perhaps check also Schumacher 2013 = Schumacher, Stefan. 2013. Historische Pho
 $ first part was originally (before 8/5/23): (k) s > ʃ 
 $ this had to be changed to sidestep then-current input-side issues in DiaSim. TODO consider restoring when this is resolved. 
 $s > ʃ
-s > ʒ / __ [+stres] (@)* [+syl]
+	$DIACLEA CORRECTION 11.27.26 -- only word initial. 
+s > ʒ / # __ [+stres] (@)* [+syl]
 
 $DV4.3K2 *tp- > ft- (perhaps after some schwa losses?) 
 $using φ  for reasons explained in formalization for DV4.3K1 
@@ -1659,7 +1665,7 @@ $DIACLEA CORRECTION A2.CLXX -- tentative LPA II tapping rules
 
 $ DIACLEA CORRECTION A1.XXIII.ɯ  in # __ [Vback but not u (or ũ)] Cvoi=son 
 		$ not u ː luftoj, luqerrë, lundër ; not voiced obstruents  lɒza > lozë, lɒgʊ > log etc; after Slav layer 2 -- lloskë, llaskonjë; not before u ː luftoj, luqerrë, lundër , (slavic) luzhi, lu(p)qerbull, luspë
-		$ yes before ã ː llengë, llërë -- but these seem outnumberd by cases that went the other way, suppressing as of Jan 25. 
+		$ yes before ã ː llengë, llërë̈-- but these seem outnumberd by cases that went the other way, suppressing as of Jan 25. 
 		$ counterfed by DV1740F2/C4.I: dlato > latë
 l > lˠ / # __ [+syl,+back,ɯhi,-ɯround] [+cons,mvoi,mson]
 ${[+hi,+back,-round,+syl];[+syl,-hi,+back]} [+cons,mvoi,mson]

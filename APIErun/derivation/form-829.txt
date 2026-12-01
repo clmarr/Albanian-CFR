@@ -1,42 +1,26 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 829:
-#bʰlexwqrˈos# >>> *#blˈua̯kəɾ# ( GOLD : #blˈɔkəɾ#) :
-bʰ l e x w q r ˈo s 
-*#bʰleːwqrˈos# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#bʰleːwqrˈos#
-*#bʰlˈeːwqrˈos# | 52 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
-*#bʰlˈeːwqros# | 53 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
-*#bʰlˈɑːwqros# | 54 : [+long,+front,-hi] > [-front,+back,+lo] 
-*#bʰlˈɑːwqrus# | 55 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
-*#bʰlˈɑːwqruh# | 61 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
-Archaic Proto-Albanian stage form : *#bʰlˈɑːwqruh#
-*#bʰlˈɒːwqruh# | 83 : [+long,+lo] > [+round,+lab] / __ ( [-syl] )* [+syl]
-*#bʰlˈɒːwkruh# | 88 : [-cont,+back] > [+hi,-lo] 
-Classical Proto-Albanian stage form : *#bʰlˈɒːwkruh#
-*#bʰlˈɒːwkrʊh# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-*#bʰlˈɒwkrʊh# | 134 : [+round] > [-long,-splng] / __ [+lab,+cont] [-lo]
-Middle Proto-Albanian I stage form : *#bʰlˈɒwkrʊh#
-*#blˈɒwkrʊh# | 138 : [+cons] > [-sg] 
-*#blˈɔwkrʊh# | 166 : [+round,+lo] > [-lo,-tense,-cons,-lat,+cont,0delrel] 
-*#blˈɔwkrʊ# | 170 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
-*#blˈowkru# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian II stage form : *#blˈowkru#
-*#blˈoβkru# | 200 : w > β 
-*#blˈowkru# | 203 : β > w / [-cons] __
-Late Proto-Albanian I stage form : *#blˈowkru#
-*#blˈoːkru# | 271 : [+stres] w > [+long] ∅
-*#blˈɔːkru# | 286 : [+syl,+round,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] 
-*#blˈɔːkɾu# | 298 : r > ɾ 
-Late Proto-Albanian II stage form : *#blˈɔːkɾu#
-*#blˈuəkɾu# | 379 : [+long,-hi,-lo,-tense,+prim] ∅ > [+hi,-long,+tense,-splng,-cons,-lat,+cont,0delrel] ə
-*#blˈuo̯kɾu# | 382 : [ihi,itense,+syl,afront,bback,uround] [-back,-front,-cons] > [+hi,+tense,-cons,-lat,+cont,0delrel] [-syl,+tense,afront,bback,uround,ulab,0stres,0prim,-cons,-lat,+cont,0delrel]
-*#blˈuo̯kɾə# | 428 : [-stres,+round,-lo] > ə / __ #
-Late Proto-Albanian III stage form : *#blˈuo̯kɾə#
-*#blˈuo̯kɾ# | 438 : [-back,-front,-stres] > ∅ / __ #
-*#blˈuo̯kɾ̩# | 537 : [+cons,+son,-nas] > [+syl,-stres,-prim,+son] / [mson,mlab,mnas] __ ( [+cons] ( @ )* ) #
-Proto-Tosk-SGheg stage form : *#blˈuo̯kɾ̩#
-*#blˈua̯kɾ̩# | 560 : [+back,-cons,-hi] > [-back,+front,+lo,-round,-lab,+tense,-cons,-lat,+cont,0delrel] / [+round] __
-Proto-Tosk stage form : *#blˈua̯kɾ̩#
-Old North Tosk stage form : *#blˈua̯kɾ̩#
-*#blˈua̯kəɾ̩# | 603 : ∅ > ə / __ [+cons,+syl]
-*#blˈua̯kəɾ# | 604 : [+syl,-cons] [+cons,+syl,aprim,bstres] > [aprim,bstres] [-syl,0stres,0prim]
-Final form : *#blˈua̯kəɾ#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 829:
+#bʰˈolxteχ# >>> *#bˈaltə# ( GOLD : #bˈaltə#) :
+bʰ ˈo l x t e χ 
+*#bʰˈolxtɑχ# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
+*#bʰˈolxtɑː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#bʰˈolxtɑː#
+*#bʰˈolhtɑː# | 11 : x > h 
+*#bʰˈoltɑː# | 23 : [+cont,-son,-cor] > ∅ / [+syl] [+son,+cons] __ [+cor]
+*#bʰˈɑltɑː# | 56 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
+Archaic Proto-Albanian stage form : *#bʰˈɑltɑː#
+*#bʰˈɑltɑ# | 82 : ɑː > ɑ 
+Classical Proto-Albanian stage form : *#bʰˈɑltɑ#
+Middle Proto-Albanian I stage form : *#bʰˈɑltɑ#
+*#bˈɑltɑ# | 138 : [+cons] > [-sg] 
+Middle Proto-Albanian II stage form : *#bˈɑltɑ#
+*#bˈalta# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#bˈalta#
+Late Proto-Albanian II stage form : *#bˈalta#
+*#bˈaːlta# | 425 : [+prim] > [+long] / __ [+cons,+son,-nas]
+Late Proto-Albanian III stage form : *#bˈaːlta#
+*#bˈaːltə# | 558 : [-stres,-cons,-hi,afront,alo] > ə / __ #
+Proto-Tosk-SGheg stage form : *#bˈaːltə#
+Proto-Tosk stage form : *#bˈaːltə#
+*#bˈaltə# | 596 : [+long] > [-long,-splng] 
+Old North Tosk stage form : *#bˈaltə#
+Final form : *#bˈaltə#

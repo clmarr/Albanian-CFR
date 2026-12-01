@@ -1,19 +1,31 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 912:
-#tˈuχ# >>> *#tˈi# ( GOLD : #tˈi#) :
-t ˈu χ 
-*#tˈuː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#tˈuː#
-Archaic Proto-Albanian stage form : *#tˈuː#
-Classical Proto-Albanian stage form : *#tˈuː#
-Middle Proto-Albanian I stage form : *#tˈuː#
-*#tˈyː# | 135 : [+back,+long,+syl,-lo] > [+front,-back] 
-*#tˈy# | 154 : [+syl] > [-long,-splng] 
-*#tˈi# | 171 : ˈy > ˈi / __ #
-Middle Proto-Albanian II stage form : *#tˈi#
-Late Proto-Albanian I stage form : *#tˈi#
-Late Proto-Albanian II stage form : *#tˈi#
-Late Proto-Albanian III stage form : *#tˈi#
-Proto-Tosk-SGheg stage form : *#tˈi#
-Proto-Tosk stage form : *#tˈi#
-Old North Tosk stage form : *#tˈi#
-Final form : *#tˈi#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 912:
+#xesˈuχsituu# >>> *#ˈytuv# ( GOLD : #ˈyt#) :
+x e s ˈu χ s i t u u 
+*#xesˈuχsituw# | 3 : [+hi,-prim] > [-syl,0stres,0prim] / [+syl] __
+*#xesˈuːsituw# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#xesˈuːsituw#
+*#hesˈuːsituw# | 11 : x > h 
+*#esˈuːsituw# | 18 : [-cor,-son,+cont] > ∅ / __ [-cons]
+*#ehˈuːhituw# | 61 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
+Archaic Proto-Albanian stage form : *#ehˈuːhituw#
+*#ehˈuːhətuw# | 68 : [-prim,+front] > ə / @ [-syl] __ [+cons] [+syl]
+Classical Proto-Albanian stage form : *#ehˈuːhətuw#
+*#eˈuːətuw# | 113 : h > ∅ / @ __ @
+*#ɛˈuːətʊw# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian I stage form : *#ɛˈuːətʊw#
+*#ɛˈyːətʊw# | 135 : [+back,+long,+syl,-lo] > [+front,-back] 
+*#ɛˈyətʊw# | 154 : [+syl] > [-long,-splng] 
+*#ɛˈyətuw# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian II stage form : *#ɛˈyətuw#
+*#ɛˈyətuβ# | 200 : w > β 
+*#ɛˈyətuw# | 203 : β > w / [-cons] __
+*#ˈyətuw# | 239 : [-prim,-long,-cons] > ∅ / # __
+Late Proto-Albanian I stage form : *#ˈyətuw#
+*#ˈytuw# | 305 : [+syl] [-stres,-lo] > [+syl,+son] ∅
+Late Proto-Albanian II stage form : *#ˈytuw#
+Late Proto-Albanian III stage form : *#ˈytuw#
+Proto-Tosk-SGheg stage form : *#ˈytuw#
+*#ˈytuv# | 562 : w > v 
+Proto-Tosk stage form : *#ˈytuv#
+Old North Tosk stage form : *#ˈytuv#
+Final form : *#ˈytuv#

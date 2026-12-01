@@ -1,12 +1,14 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 1081:
-#si# >>> *#ʃ# ( GOLD : #ʃ#) :
-s i 
-Proto-Balkan-Indo-European stage form : *#si#
-Archaic Proto-Albanian stage form : *#si#
-Classical Proto-Albanian stage form : *#si#
-*#sɪ# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian I stage form : *#sɪ#
-Middle Proto-Albanian II stage form : *#sɪ#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 1081:
+#six# >>> *#ʃ# ( GOLD : #ʃ#) :
+s i x 
+*#siː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#siː#
+Archaic Proto-Albanian stage form : *#siː#
+Classical Proto-Albanian stage form : *#siː#
+*#si# | 124 : [+syl,+front,+hi] > [-long,-splng] 
+Middle Proto-Albanian I stage form : *#si#
+Middle Proto-Albanian II stage form : *#si#
+*#sɪ# | 191 : [-stres,+front,-lo] > [+hi,-tense,-cons,-lat,+cont,0delrel] / [+cons] __
 Late Proto-Albanian I stage form : *#sɪ#
 *#ʃɪ# | 279 : s > ʃ 
 Late Proto-Albanian II stage form : *#ʃɪ#

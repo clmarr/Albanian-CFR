@@ -1,33 +1,35 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 372:
-#χenxtˈeχ# >>> *#ˈənə# ( GOLD : #ˈəndə#) :
-χ e n x t ˈe χ 
-*#χɑnxtˈeχ# | 0 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / [-cor,-son,+cont,βhi,βround] __
-*#χɑnxtˈɑχ# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
-*#χɑnxtˈɑː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#χɑnxtˈɑː#
-*#χɑnhtˈɑː# | 11 : x > h 
-*#ɑnhtˈɑː# | 18 : [-cor,-son,+cont] > ∅ / __ [-cons]
-*#ɑntˈɑː# | 23 : [+cont,-son,-cor] > ∅ / [+syl] [+son,+cons] __ [+cor]
-*#ˈɑntˈɑː# | 52 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
-*#ˈɑntɑː# | 53 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
-*#ˈɑnnɑː# | 64 : t > n / n __ [+lo] ( [-syl] )* #
-Archaic Proto-Albanian stage form : *#ˈɑnnɑː#
-*#ˈɑnnɑ# | 82 : ɑː > ɑ 
-Classical Proto-Albanian stage form : *#ˈɑnnɑ#
-Middle Proto-Albanian I stage form : *#ˈɑnnɑ#
-*#ˈɑnːɑ# | 148 : [+cor,nnas,!nlat] [+cor,+son] > [+long] ∅
-Middle Proto-Albanian II stage form : *#ˈɑnːɑ#
-*#ˈanːa# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#ˈanːa#
-*#ˈãnːa# | 342 : [-cons] > [+nas] / __ [+nas,+cons]
-Late Proto-Albanian II stage form : *#ˈãnːa#
-Late Proto-Albanian III stage form : *#ˈãnːa#
-*#ˈʌ̃nːa# | 490 : [+lo,+nas,-long,-round] > [-lo,-tense,-front,+back,-cons,-lat,+cont,0delrel] 
-*#ˈʌ̃nːə# | 558 : [-stres,-cons,-hi,afront,alo] > ə / __ #
-Proto-Tosk-SGheg stage form : *#ˈʌ̃nːə#
-*#ˈə̃nːə# | 559 : [+back,-round,+nas,-long] > [-lo,-back,-front,0tense,-lab,-round] 
-*#ˈə̃nə# | 572 : [+nas,+cons] > [-long,-splng] 
-Proto-Tosk stage form : *#ˈə̃nə#
-*#ˈənə# | 576 : [-cons,+nas] > [-nas] 
-Old North Tosk stage form : *#ˈənə#
-Final form : *#ˈənə#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 372:
+#χˈenɟʰn̩reχ# >>> *#ˈaŋɡəɾ# ( GOLD : #ˈəŋɡər#) :
+χ ˈe n ɟʰ n̩ r e χ 
+*#χˈɑnɟʰn̩reχ# | 0 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / [-cor,-son,+cont,βhi,βround] __
+*#χˈɑnɟʰn̩rɑχ# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
+*#χˈɑnɟʰn̩rɑː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#χˈɑnɟʰn̩rɑː#
+*#χˈɑnɟʰɑrɑː# | 16 : [+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense,-lat,+cont,0distr,0delrel] 
+*#ˈɑnɟʰɑrɑː# | 18 : [-cor,-son,+cont] > ∅ / __ [-cons]
+*#ˈɑnɢʰɑrɑː# | 29 : ɟʰ > ɢʰ / n __
+Archaic Proto-Albanian stage form : *#ˈɑnɢʰɑrɑː#
+*#ˈɑnɢʰɑrɑ# | 82 : ɑː > ɑ 
+*#ˈɑnɡʰɑrɑ# | 88 : [-cont,+back] > [+hi,-lo] 
+Classical Proto-Albanian stage form : *#ˈɑnɡʰɑrɑ#
+Middle Proto-Albanian I stage form : *#ˈɑnɡʰɑrɑ#
+*#ˈɑnɡɑrɑ# | 138 : [+cons] > [-sg] 
+Middle Proto-Albanian II stage form : *#ˈɑnɡɑrɑ#
+*#ˈanɡara# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#ˈanɡara#
+*#ˈanɡaɾa# | 298 : r > ɾ 
+*#ˈãnɡaɾa# | 342 : [-cons] > [+nas] / __ [+nas,+cons]
+*#ˈãnɡɐɾa# | 343 : [+lo,-stres,-long,-round] > ɐ / __ ( @ )* [+syl]
+Late Proto-Albanian II stage form : *#ˈãnɡɐɾa#
+*#ˈanɡɐɾa# | 410 : ˈã > ˈa / # ( ( @ )* [-voi] [+cor,+son] ) __ ( [+nas] ) [+hi,nson,ncont]
+Late Proto-Albanian III stage form : *#ˈanɡɐɾa#
+*#ˈaŋɡɐɾa# | 498 : {ɾ̃ b;ɾ̃ p;ɾ̃ d;ɾ̃ t;ɾ̃ ɟ;ɾ̃ c;ɾ̃ ɡ;n b;n p;n d;n t;n ɟ;n c;n ɡ;nː b;nː p;nː d;nː t;nː ɟ;nː c;nː ɡ;m b;m p;ɲ ɟ;ɲ c;ŋ ɡ;ŋ k;ŋ ɟ;ŋ c} > {m b;m b;n d;n d;ɲ ɟ;ɲ ɟ;ŋ ɡ;m b;m b;n d;n d;ɲ ɟ;ɲ ɟ;ŋ ɡ;m b;m b;n d;n d;ɲ ɟ;ɲ ɟ;ŋ ɡ;m b;m b;ɲ ɟ;ɲ ɟ;ŋ ɡ;ŋ ɡ;ɲ ɟ;ɲ ɟ} 
+*#ˈaŋɡəɾa# | 525 : ɐ > ə / [+cons] [+cons] __
+*#ˈaŋɡəɾə# | 558 : [-stres,-cons,-hi,afront,alo] > ə / __ #
+Proto-Tosk-SGheg stage form : *#ˈaŋɡəɾə#
+*#ˈaɲ̈ɡəɾə# | 559 : [+back,-round,+nas,-long] > [-lo,-back,-front,0tense,-lab,-round] 
+*#ˈaɲ̈ɡəɾ# | 564 : [-back,-front,-prim] > ∅ / [-prim] [+son,-syl] __ #
+Proto-Tosk stage form : *#ˈaɲ̈ɡəɾ#
+Old North Tosk stage form : *#ˈaɲ̈ɡəɾ#
+*#ˈaŋɡəɾ# | 602 : [+nas,-lab,+cons] > [-cor,-ant,+hi,kback,cfront,0distr] / __ [-delrel,+hi,kback,cfront,+voi]
+Final form : *#ˈaŋɡəɾ#

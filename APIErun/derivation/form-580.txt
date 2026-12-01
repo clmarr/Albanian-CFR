@@ -1,32 +1,36 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 580:
-#wˈeχdʰeti# >>> *#vˈɔð# ( GOLD : #vˈɛ#) :
-w ˈe χ dʰ e t i 
-*#wˈɑχdʰeti# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
-*#wˈɑːdʰeti# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#wˈɑːdʰeti#
-*#wˈɑːdʰet# | 33 : [+hi,-stres,-long] > ∅ / [+syl] ( @ )* [-cons] [-son] __ #
-Archaic Proto-Albanian stage form : *#wˈɑːdʰet#
-*#wˈɒːdʰet# | 83 : [+long,+lo] > [+round,+lab] / __ ( [-syl] )* [+syl]
-Classical Proto-Albanian stage form : *#wˈɒːdʰet#
-*#wˈɒːdʰe# | 97 : [+cor,-son] > ∅ / [-stres] ( [+nas,+cons] ) __ #
-*#wˈɒːdʰɛ# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian I stage form : *#wˈɒːdʰɛ#
-*#wˈɒːdɛ# | 138 : [+cons] > [-sg] 
-*#wˈɒdɛ# | 154 : [+syl] > [-long,-splng] 
-*#wˈɔdɛ# | 166 : [+round,+lo] > [-lo,-tense,-cons,-lat,+cont,0delrel] 
-*#wˈodɛ# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian II stage form : *#wˈodɛ#
-*#wˈodɪ# | 191 : [-stres,+front,-lo] > [+hi,-tense,-cons,-lat,+cont,0delrel] / [+cons] __
-*#wˈoðɪ# | 196 : d > ð / [-cons] ( [+son,-nas,+cons] ) __ [βlat,βcons]
-*#βˈoðɪ# | 200 : w > β 
-Late Proto-Albanian I stage form : *#βˈoðɪ#
-*#βˈɔðɪ# | 286 : [+syl,+round,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] 
-Late Proto-Albanian II stage form : *#βˈɔðɪ#
-*#βˈɔðə# | 385 : {ɪ;ɪ̃} > {ə;ə̃} 
-*#vˈɔðə# | 433 : [+lab,-son,+cont] > [+strid] 
-Late Proto-Albanian III stage form : *#vˈɔðə#
-*#vˈɔð# | 438 : [-back,-front,-stres] > ∅ / __ #
-Proto-Tosk-SGheg stage form : *#vˈɔð#
-Proto-Tosk stage form : *#vˈɔð#
-Old North Tosk stage form : *#vˈɔð#
-Final form : *#vˈɔð#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 580:
+#wˈeχdʰetm̩# >>> *#vˈua̯tə# ( GOLD : ...) :
+w ˈe χ dʰ e t m̩ 
+*#wˈɑχdʰetm̩# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
+*#wˈɑːdʰetm̩# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#wˈɑːdʰetm̩#
+*#wˈɑːdʰetɑ# | 16 : [+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense,-lat,+cont,0distr,0delrel] 
+Archaic Proto-Albanian stage form : *#wˈɑːdʰetɑ#
+*#wˈɑːdʰətɑ# | 68 : [-prim,+front] > ə / @ [-syl] __ [+cons] [+syl]
+*#wˈɒːdʰətɑ# | 83 : [+long,+lo] > [+round,+lab] / __ ( [-syl] )* [+syl]
+Classical Proto-Albanian stage form : *#wˈɒːdʰətɑ#
+Middle Proto-Albanian I stage form : *#wˈɒːdʰətɑ#
+*#wˈɒːdətɑ# | 138 : [+cons] > [-sg] 
+*#wˈɒdətɑ# | 154 : [+syl] > [-long,-splng] 
+*#wˈɔdətɑ# | 166 : [+round,+lo] > [-lo,-tense,-cons,-lat,+cont,0delrel] 
+*#wˈodətɑ# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian II stage form : *#wˈodətɑ#
+*#wˈoðətɑ# | 196 : d > ð / [-cons] ( [+son,-nas,+cons] ) __ [βlat,βcons]
+*#βˈoðətɑ# | 200 : w > β 
+*#βˈoðəta# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#βˈoðəta#
+*#βˈɔðəta# | 286 : [+syl,+round,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] 
+Late Proto-Albanian II stage form : *#βˈɔðəta#
+*#βˈɔðta# | 377 : [-prim,-lo,-long] > ∅ / [-son,+cons,+cont,-front] __ [-voi] [-cons]
+*#βˈɔːðta# | 378 : [+stres] > [+long] / [ɱnas,ɱson] __ ð [+cons]
+*#βˈuəðta# | 379 : [+long,-hi,-lo,-tense,+prim] ∅ > [+hi,-long,+tense,-splng,-cons,-lat,+cont,0delrel] ə
+*#βˈuo̯ðta# | 382 : [ihi,itense,+syl,afront,bback,uround] [-back,-front,-cons] > [+hi,+tense,-cons,-lat,+cont,0delrel] [-syl,+tense,afront,bback,uround,ulab,0stres,0prim,-cons,-lat,+cont,0delrel]
+*#βˈuo̯ta# | 393 : ð > ∅ / __ [+cons]
+*#vˈuo̯ta# | 433 : [+lab,-son,+cont] > [+strid] 
+Late Proto-Albanian III stage form : *#vˈuo̯ta#
+*#vˈuo̯tə# | 558 : [-stres,-cons,-hi,afront,alo] > ə / __ #
+Proto-Tosk-SGheg stage form : *#vˈuo̯tə#
+*#vˈua̯tə# | 560 : [+back,-cons,-hi] > [-back,+front,+lo,-round,-lab,+tense,-cons,-lat,+cont,0delrel] / [+round] __
+Proto-Tosk stage form : *#vˈua̯tə#
+Old North Tosk stage form : *#vˈua̯tə#
+Final form : *#vˈua̯tə#

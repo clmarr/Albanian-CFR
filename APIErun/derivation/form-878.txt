@@ -1,34 +1,35 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 878:
-#mˌoliχnos# >>> *#mˈalˠəɾ# ( GOLD : #mulˠˈi#) :
-m ˌo l i χ n o s 
-*#mˌoliːnos# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#mˌoliːnos#
-*#mˌoliːnus# | 55 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
-*#mˌɑliːnus# | 56 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
-*#mˌɑliːnuh# | 61 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
-Archaic Proto-Albanian stage form : *#mˌɑliːnuh#
-*#mˌɑlənuh# | 68 : [-prim,+front] > ə / @ [-syl] __ [+cons] [+syl]
-Classical Proto-Albanian stage form : *#mˌɑlənuh#
-*#mˈɑlənuh# | 116 : [-prim] > [+prim,+tense,+stres,+syl,-cons,+son,-lat,+cont,0delrel] / __ ( [-syl] )* [-prim,-long] [-syl,-lat] [+syl] ( [-syl] )* #
-*#mˈɑlənʊh# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian I stage form : *#mˈɑlənʊh#
-*#mˈɑlənʊ# | 170 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
-*#mˈɑlənu# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian II stage form : *#mˈɑlənu#
-*#mˈɑlɑ̃ɾ̃u# | 235 : [-prim] n > [+lo,-hi,+nas,-front,+back,+tense,-round,-lab,-cons,-lat,+cont,0delrel] ɾ̃/ __ [-stres]
-*#mˈalɑ̃ɾ̃u# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#mˈalɑ̃ɾ̃u#
-*#mˈalɐɾ̃u# | 343 : [+lo,-stres,-long,-round] > ɐ / __ ( @ )* [+syl]
-Late Proto-Albanian II stage form : *#mˈalɐɾ̃u#
-*#mˈalˠɐɾ̃u# | 350 : l > lˠ / [-cons] ( [+cor,+cont,-lat] ) __ ( m ) [-front,+syl]
-*#mˈaːlˠɐɾ̃u# | 425 : [+prim] > [+long] / __ [+cons,+son,-nas]
-*#mˈaːlˠɐɾ̃ə# | 428 : [-stres,+round,-lo] > ə / __ #
-Late Proto-Albanian III stage form : *#mˈaːlˠɐɾ̃ə#
-*#mˈaːlˠɐɾ̃# | 438 : [-back,-front,-stres] > ∅ / __ #
-*#mˈaːlˠəɾ̃# | 554 : {ɐ;ˌɐ} > {ə;ˌə} 
-Proto-Tosk-SGheg stage form : *#mˈaːlˠəɾ̃#
-Proto-Tosk stage form : *#mˈaːlˠəɾ̃#
-*#mˈaːlˠəɾ# | 579 : ɾ̃ > ɾ 
-*#mˈalˠəɾ# | 596 : [+long] > [-long,-splng] 
-Old North Tosk stage form : *#mˈalˠəɾ#
-Final form : *#mˈalˠəɾ#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 878:
+#ml̩χnieχ# >>> *#məj# ( GOLD : #mˈyjə#) :
+m l̩ χ n i e χ 
+*#ml̩χniɑχ# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
+*#ml̩χnjɑχ# | 4 : [+hi,-prim] > [-syl,0stres,0prim] / __ [+syl]
+*#ml̩χnjɑː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#ml̩χnjɑː#
+*#mɑlχnjɑː# | 12 : {r̩;ˌr̩;ˈr̩;l̩;ˌl̩;ˈl̩} > {ɑ r;ˌɑ r;ˈɑ r;ɑ l;ˌɑ l;ˈɑ l} / [-hi] __ [+back,+cont,-son] ( n ) [+hi,-cons]
+*#mɑlnjɑː# | 23 : [+cont,-son,-cor] > ∅ / [+syl] [+son,+cons] __ [+cor]
+Archaic Proto-Albanian stage form : *#mɑlnjɑː#
+*#mbɑlnjɑː# | 73 : ∅ > b / m __ ( [-stres] ) l
+*#mbɑlnjɑ# | 82 : ɑː > ɑ 
+Classical Proto-Albanian stage form : *#mbɑlnjɑ#
+Middle Proto-Albanian I stage form : *#mbɑlnjɑ#
+*#mbɑlɲɑ# | 145 : [+nas,-lab] [+hi,+front,+cont,-syl] > ɲ
+Middle Proto-Albanian II stage form : *#mbɑlɲɑ#
+*#əmbɑlɲɑ# | 241 : ∅ > ə / # __ [+son,+cons] [+cons,nnas,nson]
+*#əmbalɲa# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#əmbalɲa#
+*#ə̃mbalɲa# | 342 : [-cons] > [+nas] / __ [+nas,+cons]
+*#ə̃mbɐlɲa# | 343 : [+lo,-stres,-long,-round] > ɐ / __ ( @ )* [+syl]
+Late Proto-Albanian II stage form : *#ə̃mbɐlɲa#
+*#ə̃mbɐɲa# | 359 : [+son,+cor,-nas] > ∅ / __ ɲ
+*#ə̃mbəɲa# | 435 : [-prim] > ə / # ( ( [-syl] )* [-prim] ( [-syl] )* )* [-syl] __ [-syl] ( ( [-syl] )* [-prim] ( [-syl] )* )* #
+Late Proto-Albanian III stage form : *#ə̃mbəɲa#
+*#ə̃mbəɲə# | 558 : [-stres,-cons,-hi,afront,alo] > ə / __ #
+Proto-Tosk-SGheg stage form : *#ə̃mbəɲə#
+*#ə̃mbəɲ# | 564 : [-back,-front,-prim] > ∅ / [-prim] [+son,-syl] __ #
+Proto-Tosk stage form : *#ə̃mbəɲ#
+*#əmbəɲ# | 573 : [-prim,-cons] > [-nas] 
+*#mbəɲ# | 584 : [-prim,-round,-cons] > ∅ / # __ [+nas]
+*#məɲ# | 593 : {m b;n d} > {m;d} / # ( [-prim] ) __ [-prim,-front,-cons] [+cons,-lat]
+Old North Tosk stage form : *#məɲ#
+*#məj# | 610 : ɲ > j / [-hi] __ #
+Final form : *#məj#

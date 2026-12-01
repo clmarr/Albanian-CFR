@@ -1,21 +1,25 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 635:
-#pχtˈm̩# >>> *#pˈatə# ( GOLD : #pˈatə#) :
-p χ t ˈm̩ 
-Proto-Balkan-Indo-European stage form : *#pχtˈm̩#
-*#pχtˈɑ# | 16 : [+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense,-lat,+cont,0distr,0delrel] 
-*#pɑtˈɑ# | 26 : [+cont,-son,-cor] > ɑ 
-*#pˈɑtˈɑ# | 52 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
-*#pˈɑtɑ# | 53 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
-Archaic Proto-Albanian stage form : *#pˈɑtɑ#
-Classical Proto-Albanian stage form : *#pˈɑtɑ#
-Middle Proto-Albanian I stage form : *#pˈɑtɑ#
-Middle Proto-Albanian II stage form : *#pˈɑtɑ#
-*#pˈata# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#pˈata#
-Late Proto-Albanian II stage form : *#pˈata#
-Late Proto-Albanian III stage form : *#pˈata#
-*#pˈatə# | 558 : [-stres,-cons,-hi,afront,alo] > ə / __ #
-Proto-Tosk-SGheg stage form : *#pˈatə#
-Proto-Tosk stage form : *#pˈatə#
-Old North Tosk stage form : *#pˈatə#
-Final form : *#pˈatə#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 635:
+#pχssˈm̩# >>> *#pˈaʃə# ( GOLD : #pˈaʃə#) :
+p χ s s ˈm̩ 
+Proto-Balkan-Indo-European stage form : *#pχssˈm̩#
+*#pχssˈɑ# | 16 : [+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense,-lat,+cont,0distr,0delrel] 
+*#pɑssˈɑ# | 26 : [+cont,-son,-cor] > ɑ 
+*#pˈɑssˈɑ# | 52 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
+*#pˈɑssɑ# | 53 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
+Archaic Proto-Albanian stage form : *#pˈɑssɑ#
+Classical Proto-Albanian stage form : *#pˈɑssɑ#
+Middle Proto-Albanian I stage form : *#pˈɑssɑ#
+Middle Proto-Albanian II stage form : *#pˈɑssɑ#
+*#pˈassa# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#pˈassa#
+*#pˈaʃʃa# | 279 : s > ʃ 
+*#pˈaʃa# | 295 : [-son,acont,blab,chi] > ∅ / __ [-son,acont,blab,chi]
+Late Proto-Albanian II stage form : *#pˈaʃa#
+*#pˈaːʃa# | 426 : [+prim] > [+long] / __ [+strid]
+Late Proto-Albanian III stage form : *#pˈaːʃa#
+*#pˈaːʃə# | 558 : [-stres,-cons,-hi,afront,alo] > ə / __ #
+Proto-Tosk-SGheg stage form : *#pˈaːʃə#
+Proto-Tosk stage form : *#pˈaːʃə#
+*#pˈaʃə# | 596 : [+long] > [-long,-splng] 
+Old North Tosk stage form : *#pˈaʃə#
+Final form : *#pˈaʃə#

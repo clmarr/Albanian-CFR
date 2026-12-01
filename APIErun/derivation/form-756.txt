@@ -1,36 +1,38 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 756:
-#bʰowχrˈos# >>> *#bˈaɾ# ( GOLD : #bˈaɾ#) :
-bʰ o w χ r ˈo s 
-Proto-Balkan-Indo-European stage form : *#bʰowχrˈos#
-*#bʰowɑrˈos# | 26 : [+cont,-son,-cor] > ɑ 
-*#bʰowˈɑrˈos# | 52 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
-*#bʰowˈɑros# | 53 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
-*#bʰowˈɑrus# | 55 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
-*#bʰɑwˈɑrus# | 56 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
-*#bʰɑwˈɑruh# | 61 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
-Archaic Proto-Albanian stage form : *#bʰɑwˈɑruh#
-Classical Proto-Albanian stage form : *#bʰɑwˈɑruh#
-*#bʰˈɑwɑruh# | 111 : [+syl] [+lab,+voi,want,wcons,-nas] [+prim,+lo] > [+prim,+stres,+syl,+son] [+lab] [-stres,-prim,+syl,+son]
-*#bʰˈɑwɑrʊh# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian I stage form : *#bʰˈɑwɑrʊh#
-*#bˈɑwɑrʊh# | 138 : [+cons] > [-sg] 
-*#bˈɑwɑrʊ# | 170 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
-*#bˈɑwɑru# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian II stage form : *#bˈɑwɑru#
-*#bˈɑβɑru# | 200 : w > β 
-*#bˈɑwɑru# | 203 : β > w / [-cons] __
-*#bˈawaru# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#bˈawaru#
-*#bˈaːaru# | 271 : [+stres] w > [+long] ∅
-*#bˈaːaɾu# | 298 : r > ɾ 
-*#bˈaːɐɾu# | 343 : [+lo,-stres,-long,-round] > ɐ / __ ( @ )* [+syl]
-Late Proto-Albanian II stage form : *#bˈaːɐɾu#
-*#bˈaːɐɾə# | 428 : [-stres,+round,-lo] > ə / __ #
-Late Proto-Albanian III stage form : *#bˈaːɐɾə#
-*#bˈaːɐɾ# | 438 : [-back,-front,-stres] > ∅ / __ #
-*#bˈaːɾ# | 450 : [+prim] [-prim] > [+long] ∅
-Proto-Tosk-SGheg stage form : *#bˈaːɾ#
-Proto-Tosk stage form : *#bˈaːɾ#
-*#bˈaɾ# | 596 : [+long] > [-long,-splng] 
-Old North Tosk stage form : *#bˈaɾ#
-Final form : *#bˈaɾ#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 756:
+#bʰˈowχnnos# >>> *#bˈan# ( GOLD : #bˈun#) :
+bʰ ˈo w χ n n o s 
+Proto-Balkan-Indo-European stage form : *#bʰˈowχnnos#
+*#bʰˈowɑnnos# | 26 : [+cont,-son,-cor] > ɑ 
+*#bʰˈowɑnnus# | 55 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
+*#bʰˈɑwɑnnus# | 56 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
+*#bʰˈɑwɑnnuh# | 61 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
+Archaic Proto-Albanian stage form : *#bʰˈɑwɑnnuh#
+*#bʰˈɑwˈɑnnuh# | 80 : [+syl] > [+prim,+stres,+syl,+son] / [+prim] [-syl,-lat] __ [-syl] [-syl] ( [-syl] )* [+syl]
+*#bʰˌɑwˈɑnnuh# | 81 : [+prim] > [-prim,+syl,+son] / __ ( @ )* [+prim]
+Classical Proto-Albanian stage form : *#bʰˌɑwˈɑnnuh#
+*#bʰˈɑwɑnnuh# | 111 : [+syl] [+lab,+voi,want,wcons,-nas] [+prim,+lo] > [+prim,+stres,+syl,+son] [+lab] [-stres,-prim,+syl,+son]
+*#bʰˈɑwɑnnʊh# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian I stage form : *#bʰˈɑwɑnnʊh#
+*#bˈɑwɑnnʊh# | 138 : [+cons] > [-sg] 
+*#bˈɑwɑnːʊh# | 148 : [+cor,nnas,!nlat] [+cor,+son] > [+long] ∅
+*#bˈɑwɑnːʊ# | 170 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
+*#bˈɑwɑnːu# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian II stage form : *#bˈɑwɑnːu#
+*#bˈɑβɑnːu# | 200 : w > β 
+*#bˈɑwɑnːu# | 203 : β > w / [-cons] __
+*#bˈawanːu# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#bˈawanːu#
+*#bˈaːanːu# | 271 : [+stres] w > [+long] ∅
+*#bˈaːãnːu# | 342 : [-cons] > [+nas] / __ [+nas,+cons]
+*#bˈaːɐnːu# | 343 : [+lo,-stres,-long,-round] > ɐ / __ ( @ )* [+syl]
+Late Proto-Albanian II stage form : *#bˈaːɐnːu#
+*#bˈaːɐnːə# | 428 : [-stres,+round,-lo] > ə / __ #
+Late Proto-Albanian III stage form : *#bˈaːɐnːə#
+*#bˈaːɐnː# | 438 : [-back,-front,-stres] > ∅ / __ #
+*#bˈaːnː# | 450 : [+prim] [-prim] > [+long] ∅
+Proto-Tosk-SGheg stage form : *#bˈaːnː#
+*#bˈaːn# | 572 : [+nas,+cons] > [-long,-splng] 
+Proto-Tosk stage form : *#bˈaːn#
+*#bˈan# | 596 : [+long] > [-long,-splng] 
+Old North Tosk stage form : *#bˈan#
+Final form : *#bˈan#

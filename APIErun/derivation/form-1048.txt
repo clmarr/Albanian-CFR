@@ -1,41 +1,30 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 1048:
-#dʰrˈeːɟʰˈesm̩# >>> *#dɾˈi# ( GOLD : #dɾˈɔða#) :
-dʰ r ˈeː ɟʰ ˈe s m̩ 
-Proto-Balkan-Indo-European stage form : *#dʰrˈeːɟʰˈesm̩#
-*#dʰrˈeːɟʰˈesɑ# | 16 : [+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense,-lat,+cont,0distr,0delrel] 
-*#dʰrˈeːɟˈesɑ# | 31 : ɟʰ > ɟ / @ __ [-cons]
-*#dʰrˈeːd͡zˈesɑ# | 49 : [-cont,+front] > [+delrel,-sg,+strid,+cor,+ant,-distr,-front,-hi,-cont,+cons,0tense] 
-*#dʰrˈɑːd͡zˈesɑ# | 54 : [+long,+front,-hi] > [-front,+back,+lo] 
-*#dʰrˈɑːd͡zˈehɑ# | 61 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
-Archaic Proto-Albanian stage form : *#dʰrˈɑːd͡zˈehɑ#
-*#dʰrˌɑːd͡zˈehɑ# | 81 : [+prim] > [-prim,+syl,+son] / __ ( @ )* [+prim]
-*#dʰrˌɒːd͡zˈehɑ# | 83 : [+long,+lo] > [+round,+lab] / __ ( [-syl] )* [+syl]
-Classical Proto-Albanian stage form : *#dʰrˌɒːd͡zˈehɑ#
-*#dʰrˌɒːd͡zˈeɑ# | 113 : h > ∅ / @ __ @
-*#dʰrˌɒːd͡zˈɛɑ# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian I stage form : *#dʰrˌɒːd͡zˈɛɑ#
-*#drˌɒːd͡zˈɛɑ# | 138 : [+cons] > [-sg] 
-*#drˌɒd͡zˈɛɑ# | 154 : [+syl] > [-long,-splng] 
-*#drˌɒd͡zˈɛjɑ# | 163 : ∅ > j / [+front,+syl,-lo] __ [+lo]
-*#drˌɔd͡zˈɛjɑ# | 166 : [+round,+lo] > [-lo,-tense,-cons,-lat,+cont,0delrel] 
-*#drˌɔðˈɛjɑ# | 176 : [+delrel,+ant,+cor] > [+cont,+distr,-strid,-hi,-front,0delrel,+cor] 
-*#drˌoðˈɛjɑ# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian II stage form : *#drˌoðˈɛjɑ#
-*#drˌoðˈɛɪ̯ɑ# | 216 : j > ɪ̯ / __ ɑ
-*#drˌoðˈɛjɑ# | 229 : ɪ̯ > j 
-*#drˌoðˈiɑ# | 245 : [+syl,αround,αtense,-back] [-syl,-cons,+front,+hi,+tense] > [+hi,-lo,+tense,-cons,-lat,+cont,0delrel] ∅
-*#drˌoðˈia# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#drˌoðˈia#
-*#drˌɔðˈia# | 286 : [+syl,+round,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] 
-*#dɾˌɔðˈia# | 298 : r > ɾ 
-*#dɾˌɔˈia# | 303 : ð > ∅ / [-prim] __ [+prim]
-*#dɾəˈiːa# | 307 : [+stres,-prim,-long] [+syl] > ə [+long,+stres,+syl,+son]
-Late Proto-Albanian II stage form : *#dɾəˈiːa#
-Late Proto-Albanian III stage form : *#dɾəˈiːa#
-*#dɾˈiːa# | 448 : [-stres,-hi] [+syl,aprim] > ∅ [along]
-*#dɾˈiː# | 450 : [+prim] [-prim] > [+long] ∅
-Proto-Tosk-SGheg stage form : *#dɾˈiː#
-Proto-Tosk stage form : *#dɾˈiː#
-*#dɾˈi# | 596 : [+long] > [-long,-splng] 
-Old North Tosk stage form : *#dɾˈi#
-Final form : *#dɾˈi#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 1048:
+#dʰrˈeχɟseχ# >>> *#dɾˈɔðə# ( GOLD : #dɾˈɛðə#) :
+dʰ r ˈe χ ɟ s e χ 
+*#dʰrˈɑχɟsɑχ# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
+*#dʰrˈɑːɟsɑː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#dʰrˈɑːɟsɑː#
+*#dʰrˈɑːɟɑː# | 39 : s > ∅ / [+syl] [+front,-cont] __ [+syl]
+*#dʰrˈɑːd͡zɑː# | 49 : [-cont,+front] > [+delrel,-sg,+strid,+cor,+ant,-distr,-front,-hi,-cont,+cons,0tense] 
+Archaic Proto-Albanian stage form : *#dʰrˈɑːd͡zɑː#
+*#dʰrˈɑːd͡zɑ# | 82 : ɑː > ɑ 
+*#dʰrˈɒːd͡zɑ# | 83 : [+long,+lo] > [+round,+lab] / __ ( [-syl] )* [+syl]
+Classical Proto-Albanian stage form : *#dʰrˈɒːd͡zɑ#
+Middle Proto-Albanian I stage form : *#dʰrˈɒːd͡zɑ#
+*#drˈɒːd͡zɑ# | 138 : [+cons] > [-sg] 
+*#drˈɒd͡zɑ# | 154 : [+syl] > [-long,-splng] 
+*#drˈɔd͡zɑ# | 166 : [+round,+lo] > [-lo,-tense,-cons,-lat,+cont,0delrel] 
+*#drˈɔðɑ# | 176 : [+delrel,+ant,+cor] > [+cont,+distr,-strid,-hi,-front,0delrel,+cor] 
+*#drˈoðɑ# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian II stage form : *#drˈoðɑ#
+*#drˈoða# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#drˈoða#
+*#drˈɔða# | 286 : [+syl,+round,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] 
+*#dɾˈɔða# | 298 : r > ɾ 
+Late Proto-Albanian II stage form : *#dɾˈɔða#
+Late Proto-Albanian III stage form : *#dɾˈɔða#
+*#dɾˈɔðə# | 558 : [-stres,-cons,-hi,afront,alo] > ə / __ #
+Proto-Tosk-SGheg stage form : *#dɾˈɔðə#
+Proto-Tosk stage form : *#dɾˈɔðə#
+Old North Tosk stage form : *#dɾˈɔðə#
+Final form : *#dɾˈɔðə#

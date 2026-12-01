@@ -1,23 +1,22 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 970:
-#dˈuwoix# >>> *#dˈuj# ( GOLD : #dˈy#) :
-d ˈu w o i x 
-*#dˈuwojx# | 3 : [+hi,-prim] > [-syl,0stres,0prim] / [+syl] __
-Proto-Balkan-Indo-European stage form : *#dˈuwojx#
-*#dˈuwojh# | 11 : x > h 
-*#dˈuojh# | 20 : [-cons,-syl] > ∅ / [+syl,-lo,-long] __ [-prim]
-*#dˈuoj# | 24 : h > ∅ / [+syl] ( @ )* __
-*#dˈuuj# | 55 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
-Archaic Proto-Albanian stage form : *#dˈuuj#
-Classical Proto-Albanian stage form : *#dˈuuj#
-*#dˈʊʊj# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian I stage form : *#dˈʊʊj#
-*#dˈuuj# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian II stage form : *#dˈuuj#
-Late Proto-Albanian I stage form : *#dˈuuj#
-*#dˈuj# | 305 : [+syl] [-stres,-lo] > [+syl,+son] ∅
-Late Proto-Albanian II stage form : *#dˈuj#
-Late Proto-Albanian III stage form : *#dˈuj#
-Proto-Tosk-SGheg stage form : *#dˈuj#
-Proto-Tosk stage form : *#dˈuj#
-Old North Tosk stage form : *#dˈuj#
-Final form : *#dˈuj#
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 970:
+#dwˈeχix# >>> *#dˈa# ( GOLD : #dˈy#) :
+d w ˈe χ i x 
+*#dwˈɑχix# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
+*#dwˈɑχiː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#dwˈɑχiː#
+*#dwˈɑiː# | 18 : [-cor,-son,+cont] > ∅ / __ [-cons]
+Archaic Proto-Albanian stage form : *#dwˈɑiː#
+*#dˈɑiː# | 89 : w > ∅ / [-syl] __
+Classical Proto-Albanian stage form : *#dˈɑiː#
+*#dˈɑi# | 124 : [+syl,+front,+hi] > [-long,-splng] 
+Middle Proto-Albanian I stage form : *#dˈɑi#
+Middle Proto-Albanian II stage form : *#dˈɑi#
+*#dˈai# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#dˈai#
+*#dˈa# | 305 : [+syl] [-stres,-lo] > [+syl,+son] ∅
+Late Proto-Albanian II stage form : *#dˈa#
+Late Proto-Albanian III stage form : *#dˈa#
+Proto-Tosk-SGheg stage form : *#dˈa#
+Proto-Tosk stage form : *#dˈa#
+Old North Tosk stage form : *#dˈa#
+Final form : *#dˈa#

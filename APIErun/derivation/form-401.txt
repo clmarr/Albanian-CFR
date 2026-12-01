@@ -1,21 +1,26 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 401:
-#ħewˈi# >>> *#ˈa# ( GOLD : #v#) :
-ħ e w ˈi 
-*#ħɑwˈi# | 0 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / [-cor,-son,+cont,βhi,βround] __
-Proto-Balkan-Indo-European stage form : *#ħɑwˈi#
-*#ɑwˈi# | 18 : [-cor,-son,+cont] > ∅ / __ [-cons]
-Archaic Proto-Albanian stage form : *#ɑwˈi#
-Classical Proto-Albanian stage form : *#ɑwˈi#
-*#ˈɑwˈi# | 117 : [-prim] > [+prim,+tense,+stres,+syl,-cons,+son,-lat,+cont,0delrel] / __ ( [-syl] )* [+prim] ( [-syl] )* #
-*#ˈɑwˈɪ# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˈɑwɪ# | 126 : [+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __
-Middle Proto-Albanian I stage form : *#ˈɑwɪ#
-Middle Proto-Albanian II stage form : *#ˈɑwɪ#
-*#ˈɑβɪ# | 200 : w > β 
-*#ˈɑwɪ# | 203 : β > w / [-cons] __
-*#ˈawɪ# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#ˈawɪ#
-*#ˈaːɪ# | 271 : [+stres] w > [+long] ∅
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 401:
+#ħewsˈuχs# >>> *#ˈa# ( GOLD : #aˈi#) :
+ħ e w s ˈu χ s 
+*#ħɑwsˈuχs# | 0 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / [-cor,-son,+cont,βhi,βround] __
+*#ħɑwsˈuːs# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#ħɑwsˈuːs#
+*#ɑwsˈuːs# | 18 : [-cor,-son,+cont] > ∅ / __ [-cons]
+*#ɑwhˈuːh# | 61 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
+Archaic Proto-Albanian stage form : *#ɑwhˈuːh#
+Classical Proto-Albanian stage form : *#ɑwhˈuːh#
+*#ɑwˈuːh# | 113 : h > ∅ / @ __ @
+*#ˈɑwˈuːh# | 117 : [-prim] > [+prim,+tense,+stres,+syl,-cons,+son,-lat,+cont,0delrel] / __ ( [-syl] )* [+prim] ( [-syl] )* #
+*#ˈɑwuːh# | 126 : [+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __
+Middle Proto-Albanian I stage form : *#ˈɑwuːh#
+*#ˈɑwyːh# | 135 : [+back,+long,+syl,-lo] > [+front,-back] 
+*#ˈɑwyh# | 154 : [+syl] > [-long,-splng] 
+*#ˈɑwy# | 170 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
+Middle Proto-Albanian II stage form : *#ˈɑwy#
+*#ˈɑβy# | 200 : w > β 
+*#ˈɑwy# | 203 : β > w / [-cons] __
+*#ˈawy# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#ˈawy#
+*#ˈaːy# | 271 : [+stres] w > [+long] ∅
 *#ˈaː# | 305 : [+syl] [-stres,-lo] > [+syl,+son] ∅
 Late Proto-Albanian II stage form : *#ˈaː#
 Late Proto-Albanian III stage form : *#ˈaː#

@@ -1,16 +1,17 @@
-Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 702:
-#spˈeros# >>> *#fˈie̯ɾ# ( GOLD : #fˈie̯ɾ#) :
-s p ˈe r o s 
-Proto-Balkan-Indo-European stage form : *#spˈeros#
-*#psˈeros# | 40 : s [-cont,-cor] ∅ > ∅ [-cont,-cor,+cons,0distr,0tense] s/ # ( ( @ )* [+son] ) __
-*#ɸˈeros# | 47 : [-cont,-cor,pant] s > [+cont,-front,!pback,!phi,-lo,0delrel] ∅
-*#ɸˈerus# | 55 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
-*#ɸˈeruh# | 61 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
-Archaic Proto-Albanian stage form : *#ɸˈeruh#
-Classical Proto-Albanian stage form : *#ɸˈeruh#
-*#ɸˈɛrʊh# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-Middle Proto-Albanian I stage form : *#ɸˈɛrʊh#
-*#ɸˈɛrʊ# | 170 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
+Derivation file for run '../Albanian-cfr/APIErun'; form ID 702:
+#spˈerxom# >>> *#fˈie̯ɾ# ( GOLD : #fˈie̯ɾ#) :
+s p ˈe r x o m 
+Proto-Balkan-Indo-European stage form : *#spˈerxom#
+*#spˈerhom# | 11 : x > h 
+*#spˈerom# | 18 : [-cor,-son,+cont] > ∅ / __ [-cons]
+*#psˈerom# | 40 : s [-cont,-cor] ∅ > ∅ [-cont,-cor,+cons,0distr,0tense] s/ # ( ( @ )* [+son] ) __
+*#ɸˈerom# | 47 : [-cont,-cor,pant] s > [+cont,-front,!pback,!phi,-lo,0delrel] ∅
+*#ɸˈerum# | 55 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
+Archaic Proto-Albanian stage form : *#ɸˈerum#
+Classical Proto-Albanian stage form : *#ɸˈerum#
+*#ɸˈeru# | 98 : [+nas,+cons] > ∅ / [-stres] __ #
+*#ɸˈɛrʊ# | 123 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian I stage form : *#ɸˈɛrʊ#
 *#ɸˈɛru# | 177 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
 Middle Proto-Albanian II stage form : *#ɸˈɛru#
 Late Proto-Albanian I stage form : *#ɸˈɛru#

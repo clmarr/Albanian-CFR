@@ -190,13 +190,16 @@ $merged in: 2.3I2 ~ PIE *-us- > ū / __ {l,r}
 
 [+syl,-cons] > [+long] / __ s [+cor,+son,-nas]
 	$ C2.XIX.ds -- also in ds and dk₁: c͡çɑnˈids -} theri , pˈedsi -} posh, p'edsiteros :} poshtër, perhaps bythë < bʰudʰ-k₁eh₂, h₁engʰrodʰ-scoh₂ > ngredh, ɟʰedscoh₂ > doh "shit". D assimilates before prevocalic s, but deletes otherwise. Only d itself assimiates -- not others. Not dʰ [ bʰudʰsā > budhë], not ɟ [dʰrāɟsa-edʰjā > dredhëz],  not ɢ -- sagsos > gjah, sagsonioh₂ > gjuaj... 
-	$ NOV 26 '26 fix -- does not lengthen /a/!  --- rrah [radʰscoχ > rrah] , ladsata > lashtë etc. Otherwise, deletion still occurs even if lengthening doesn't 
+	$ NOV 26 '26 fix -- does not lengthen /a/!  --- rrah [radʰscoχ > rrah] , ladsata > lashtë etc. Otherwise, deletion still occurs even if lengthening doesn't. Lengthening also doesn't happen to initial vowels. Lengthening requires tonic or countertonic stress. 
 		$ḱh₃nids > caníds > thëri; ǵʰédscoh₂ > dedscō > doh 
 		$ pedsi  > pˈēssi > posh , poshtër
-			$ exceptionː xsentods > ... >  është? 
-[+syl,-cons,-lo] > [+long] / __ d [-voi,sstrid,-sfront]
+[+stres,-cons,-lo] > [+long] / @ __ d [-voi,sstrid,-sfront]
+	$SUPPRESSED. Places where d passes to s vs. being just deleted are handled by later rules. 
 d > s / @ [+syl,-cons] __  [-voi,sstrid,-sfront] [+syl]
 d > ∅ / @ [+syl,-cons] __  [-voi,sstrid,-sfront] 
+
+$ DIACLEA CORRECTION A1.LXIII posttonic penultimate obstruents and *l (kashtë) deleted before s if followed by asyllabic
+[lson,llat] > ∅ / [+prim] __ s ([-syl])+ ([-prim] (@)*)* # 
 
 $DIACLEA CORRECTION A1.XXXXVIII.cs -- before rest of A1.XXXXVIII, which would counterfeed it, intervocalic c/ɟ s > c/ɟ after unround consonants [djath, dredh, etc.], > ss after round consonants [push]. 
 [+front,-cont] > s / [+round] __ s
@@ -225,8 +228,8 @@ $w > β $w > β here SUPPRESSED -- DIACLEA CORRECTION D3.IX -- DV1743.B4 (Lw > L
 $DIACLEA CORRECTION  A2.CLXXXIV -- PIE sr > str if next consonant is voiceless stop
 ∅ > t / s __ r ([-cons])* [-voi,-cont] 
 
-$DIACLEA CORRECTION A1.L deletion of s after coronal sonorants in pre-APA, before Kortlandt's s.s  > th.s dissimilation law DV4.3G2. 
-s > ∅ / [+cor,+son] __
+$DIACLEA CORRECTION A1.L deletion of s after coronal sonorants in pre-APA, before Kortlandt's s.s  > th.s dissimilation law DV4.3G2. Doesn't happen before obstruents: *k2olh2steh2 > *kolsta > kalsta > kashtë; bʰersik2eh2 > bɛrska > bjeshkë. After n and l, only happens post-tonically. 
+s > ∅ / {r;[+prim] [+cor,+son]} __ ([+son] (@)*) # 
 
 $DV4.3G2 (and Kortlandt 1987 p219 s2) -- s "dissimilates" before Vs; in Kortlandt 1987 p219 this goes straight to θ but Kortlandt'87 generally works in terms of ultimate reflexes without excluding intermediate forms; De Vaan'18 has it go to the intermediate *tɕ (which for reasons discussed above is cç in this cascade). Inasmuch as this has to happen before that following s is about to be mutated, we're working with what De Vaan asserts the ancestor of θ to be at this time -- namely, the aforementioned affricate. Phonetically of course this compromise is suspect (the segment asserted by De Vaan, unlike the one being used as a proxy here, actually is a sibilant and a strident...) but that the details here can be worked on later. 
 $DIACLEA CORRECTION C1B.XXII -- DV4.3G2 only applies across tonic.
@@ -235,18 +238,12 @@ $DIACLEA CORRECTION C3B.XXVII -- Kortland's s > θ dissimilation rule restricted
 $DIACLEA CORRECTION D3.XV -- Og had s > c͡ç via this rule, changed to t͡s per D3.XV, cutting out the "middle man" 
 s > t͡s / # __ ( [+back,+cont] )* [+prim,+back] ( [+back,+cont] )* s
 
-$DIACLEA CORRECTION D3.XVII -- DV3.3A3 suppressed as it is handled by A1.IL; DV4.3Q5 merged into DV2.3G3.I/C2.VII, with no lengthening for consonants. Lengthening now occurs across coronasl too 
-$DV4.3Q5 -- s effaced before l,m,n,r -- so, sonorant consonants. Not if syllabic -- e.g. shtërpij.
-$this also handles DV3.3A3 = DV1741A3 
-$but this must come after DV2.3G3 and DV2.3I3 so as not to bleed their vowel-lengthening aspects. (if this is all more broadly conceived as vowel lengthening this could be of interest as it is also attested for Doric, Ionic and Attic)
-$grouping this also with effective loss before "medial" d and dʰ implicated in Kortlandt 1987 -- 
-$per Kortlandt 1987 p220 s5iii -- medial PIE *-sd(h)- (he seems to mean intervocalic for "medial") yielded the same reflex of *-d(h)- in -dh- (=/ð/) -- but the *s needs to be gone to feed this! 
-$DIACLEA CORRECTION D3.XVII -- DV3.3A3 suppressed as it is handled by A1.IL; DV4.3Q5 merged into DV2.3G3.I/C2.VII, with no lengthening for consonants.  $s > ∅ / __ {[+son,+cons,-syl];d;dʰ}
-s > ∅ / __ [+cons,+son,-syl]
 
-
-$DIACLEA CORRECTION A2.CLXXIV cluster simplifications where by TsC > ssC. Bleeds DV4.3- s + stop > {af}frication phenomena and A1.IL: e.g. xeɟʰstˈm̩ > jashtë not something in -th-t- and likewise for sek₁st-m̩ > gjashtë, plus general outcome of consonant initial roots prefixed in h₁eg₁ʰs- in sh- . Happens before glides too : pitsieh₂ > pˈitsjā > pissjā > pishë.  If this is changed to a deletion rule it would have to be conditioned so that it only occurs post internally, not at anlaut, hence no bleeding in the cases of sk₁h₂ir- > hir , sk₁h₂ieh₂s > hije. Doesn't delete s -- dis-sqelm > çalë not dëhalë to dalë etc. Unfavorable to have it as a deletoin rule bc then it could actually feed s + stop coalescence. Not word initialː sk₁hieh₂s > hijë "shadow"
+$DIACLEA CORRECTION A2.CLXXIV cluster simplifications where by TsC > ssC. Bleeds DV4.3- s + stop > {af}frication phenomena and A1.IL: e.g. xeɟʰstˈm̩ > jashtë not something in -th-t- and likewise for sek₁st-m̩ > gjashtë, plus general outcome of consonant initial roots prefixed in h₁eg₁ʰs- in sh- . Happens before glides too : pitsieh₂ > pˈitsjā > pissjā > pishë.  If this is changed to a deletion rule it would have to be conditioned so that it only occurs post internally, not at anlaut, hence no bleeding in the cases of sk₁h₂ir- > hir , sk₁h₂ieh₂s > hije. Doesn't delete s -- dis-sqelm > çalë not dëhalë to dalë etc. Unfavorable to have it as a deletion rule bc then it could actually feed s + stop coalescence. Not word initialː sk₁hieh₂s > hijë "shadow"
 [-cont] > s / @ __ s [-syl]
+
+$ A2.CLXXXIX -- PIE onset clusters of coronal stop + peripheral stop metathesize: ftoh, vdes, vdjerr etc. 
+[-cont,+cor] [-cont,-cor,aant,blab,cfront,uround,gback] > [-cor,aant,-ahi,blab,cfront,uround,gback] [+cor,-distr,+ant,-hi,-front,-back,-lab,-round] / # __
 
 
 $DV4.3K1 *sp > *f,-- cf also Kortlandt 1987 p220 s5i
@@ -262,6 +259,14 @@ $FORMERLY: s [-cont,-cor,pant] > ∅ [+cont,-front,-pback,-phi,-lo]
 $DIACLEA CORRECTION A1.XXXXVIII -- this is now applying to C-cor s instead
 [-cont,-cor,pant] s > [+cont,-front,-pback,-phi,-lo] ∅
 
+$DIACLEA CORRECTION D3.XVII -- DV3.3A3 suppressed as it is handled by A1.IL; DV4.3Q5 merged into DV2.3G3.I/C2.VII, with no lengthening for consonants. Lengthening now occurs across coronasl too 
+$DV4.3Q5 -- s effaced before l,m,n,r -- so, sonorant consonants. Not if syllabic -- e.g. shtërpij.
+$this also handles DV3.3A3 = DV1741A3 
+$but this must come after DV2.3G3 and DV2.3I3 so as not to bleed their vowel-lengthening aspects. (if this is all more broadly conceived as vowel lengthening this could be of interest as it is also attested for Doric, Ionic and Attic)
+$grouping this also with effective loss before "medial" d and dʰ implicated in Kortlandt 1987 -- 
+$per Kortlandt 1987 p220 s5iii -- medial PIE *-sd(h)- (he seems to mean intervocalic for "medial") yielded the same reflex of *-d(h)- in -dh- (=/ð/) -- but the *s needs to be gone to feed this! 
+$DIACLEA CORRECTION D3.XVII -- DV3.3A3 suppressed as it is handled by A1.IL; DV4.3Q5 merged into DV2.3G3.I/C2.VII, with no lengthening for consonants. Bled by, and counterbleeds, DV4.3K1 (flugë etc). $s > ∅ / __ {[+son,+cons,-syl];d;dʰ}
+s > ∅ / __ [+cons,+son,-syl]
 
 
 $DIACLEA CORRECTION A1.XXXXVIII.ds -- limited effect of T + s affricate formation upon ds and dhs, finally apparently, feeding A1.IL: h₁eɟʰs > edʰs > ith , maybe k₁Hnids > theri. Not medial - lh₁dsm̩ > lashë, pedsi to posh, pedsiteros  to pështjerë  ; xlowdhsmtm to lashtë . Not initial -- ds > ç.
@@ -287,7 +292,7 @@ $DV4.3I2 & J2 -- fronting of pre-palatal-vowel labiovelars into what are (ultima
 $DIACLEA CORRECTION C2.VIII labiodorsal fronting in pre-APA no longer involves loss of labiality. 
 [-cont,+back,+hi] > [+delrel,+strid,+distr,-hi,-back,+front,-round] / __ [-cons,+front,-lo]
 
-$ DIACLEA CORRECTION  A2.CLXXIIretraction of stress off of final non-high vowels in pre-APA. Conditioned by CPIE hiatus gliding. Feeds final syll o > u.  --  combining former DIACLEA CORRECTION C1.B.XV -- ɑː > ɒː in Archaic Proto-Albanian now doesn't occur in final syllables of non-monosyllables. Handled by feeding A2.CXXXXV, via general stress retraction off of final low vowels in non-monosyllables. Doesn't retract onto anlaut (χepˈo > pa not apë etc.). This does not bleed countertonic em > um (cemttrˈom > t͡sˌemttrˈa > thundër; sˌeːmχtiˈeχ > #ʒˌuːmɑt͡ʃˈɑː). Also resposnible for cases like lëgatë rather than ljegtë via CPA retraction. May feed s > ɟ rather than ʃ in some cases, unclear though. Broadening this to retraction of stress off of final non-high vowels in pre-APA, onto syllable immediately before.
+$ DIACLEA CORRECTION  A2.CLXXII retraction of stress off of final non-high vowels in pre-APA. Conditioned by CPIE hiatus gliding. Feeds final syll o > u.  --  combining former DIACLEA CORRECTION C1.B.XV -- ɑː > ɒː in Archaic Proto-Albanian now doesn't occur in final syllables of non-monosyllables. Handled by feeding A2.CXXXXV, via general stress retraction off of final low vowels in non-monosyllables. Doesn't retract onto anlaut (χepˈo > pa not apë etc.). This does not bleed countertonic em > um (cemttrˈom > t͡sˌemttrˈa > thundër; sˌeːmχtiˈeχ > #ʒˌuːmɑt͡ʃˈɑː). Also resposnible for cases like lëgatë rather than ljegtë via CPA retraction. May feed s > ɟ rather than ʃ in some cases, unclear though. Broadening this to retraction of stress off of final non-high vowels in pre-APA, onto syllable immediately before.
 [+syl] > [+prim] / __ ([-syl])* [-hi,+prim] ([-syl])* #
 [-hi,+prim] > [-stres] / [+prim] (@)* __ ([-syl])* #
 
@@ -924,10 +929,10 @@ $ DIACLEA CORRECTION A2.XXXI.b MPA stress retraction V B-strid ˈV-hi C/W Vocoid
 [+syl] [+lab,-strid,+voi,-nas] [+prim,-hi] > [+prim] [+lab] [-stres] / __ [-syl] [-cons]
 
 $ DIACLEA CORRECTION A2.XXIII.α  [-son] s T2 > sT2 ː brōtascu > breshk, potest-ā- > pushtoj, potestātem > pushtet; trumpisc-ā- > trushkyej [this is an error. tho.] -- feeds pre-fricative nasal loss [this happens later so it can be fed later.]ǃ Causes compensatory lengthening for nonrounds, as seen in non-reduction for farkoj, mashtroj, , and ultimate diphthohngization for mjeshtër. Counterfeeds loss of primary length. Doesn't feed round vowel lengtheningː breshkë not bryeshkë. TODO consider merger with aw > ā phenomenon. 
-	$DIACLEA CORRECTION A2.XXIII.h - merging with .αː deletion of final PIE s > h with lengthening of prior V>. 
+	$DIACLEA CORRECTION A2.XXIII.h - merging with .αː deletion of final PIE s > h with lengthening of prior V if not initial. 
 		$however, *s from Latin doesn't delete finally at least after stressed vowels (quis > qysh) -- unlike *k (sīc > shi), or *h < PIE *s. 
 			$non-of the Latin cases here seem to show deletion of *s either so it can be merged in easily. 
-[+syl,-round] > [+long] / __ [-son] ([+cont,-syl] [-cont,-son] (@)*) #
+[+syl,-round] > [+long] / @ __ [-son] ([+cont,-syl] [-cont,-son] (@)*) #
 [-son,-strid] > ∅ / __ ([+cont,-syl] [-cont,-son] (@)*) #
 
 $DIACLEA CORRECTION A2.CLXXVI final y > i in MPA II after specifically obstruents (suh₂ > sˈyː > shi "rain"; tuh₂ > tˈyː > ti "you.2sg", suh₂s > t͡sˈyːh > thi "boar") and nasals (muh₁s > mˈyːh > mˈyː > mi "mouse", nuh₁ > nyː > ni "now"), not liquids (druh₂ni > dry "lock"), in some other cases may be blocked by -j (ty 2sg.acc, ) or -w (h₃k₃ih₁-wes > sy "eye", cf. Armenian ac'ik; dy < duwih₁, etc.). Fed by loss of final -h, COUNTERFED by -iwi > y (dy "two", sy "eye"). Currently not having the liquids exception or any exception as not enough data.
@@ -1991,13 +1996,11 @@ $ k > f aspect is bled before front vowels by k > j phenomena it seems (DV1744.J
 $ De Vaan does not include ps > fs(h) -- data seems inconsistent as there is gripsa > grifshë but psh- outcomes in supsīritāre > psherëtij and supsīrium > pshirë. 
 $ handling DV2.2.2b.iii (kˌət  >ft ) here too. 
 $ DIACLEA CORRECTION C1.B.XIX -- in MPA I, aspect of DV2.2.2b.iii in having kə >f before t is removed-- no longer necessary, handled by proper vowel elision phenomena. 
-$ DIACLEA CORRECTION C1A.IX : k>p> f phenomena now broadened to all non-coronal voiceless segments before voiceless coronals; consolidated into single rule in the process. Previously: p > k / __ t ; k > f / __ {t;s} . Not fed by ʊ > ∅ -- langʊsʊka >Lënckë not *Lëfckë, zambʊʃa > Zëmçë not Zëfckë-- so that must be afterward or, as present, this must be conditioned on following a vocoid. Çafkë "heron" < PSl čapʊka shows this happens in labial-dorsal too. 
-[-voi,-cor] > f / # ((@)* [-cons]) __ [-voi,-lab]
+$ DIACLEA CORRECTION C1A.IX : k>p> f phenomena now broadened to all non-coronal obstruent segments before obstruent non-labials; consolidated into single rule in the process. Previously: p > k / __ t ; k > f / __ {t;s} . Not fed by ʊ > ∅ -- langʊsʊka >Lënckë not *Lëfckë, zambʊʃa > Zëmçë not Zëfckë-- so that must be afterward or, as present, this must be conditioned on following a vocoid. Çafkë "heron" < PSl čapʊka shows this happens in labial-dorsal too. Effects vdjerr, vdes too. 
+[-son,-cor,+cons] > [+cont,+ant,+lab,+strid,-hi,-round,-back,-front] / # ((@)* [-cons]) __ [-son,-lab]
 
 $DIACLEA CORRECTION A2.CX.ðD countertonic a > ɐ  after anything not long {not r:} and before ST followed by ˈV. Can see through n after ST 
 [+lo,-long,-round,-prim,+stres,-nas] > ɐ / [-long] __ [+cont,-son] [-cont] ([+nas]) [+prim]
-
-
 
 $DV4.1N (=DV1742I) OAlb f < PAlb θ / C __, including OAlb ënfle -- cf Matzinger 2006: 71 -- Matzinger, Joachim. 2006.  Altalbanische Text Mbsuame e Kreshterë (Dottrina cristiana) des Lekë Matrënga von 1592. Eine Einführing in die albanische Sprachwissenschaft. Seems to be in all dialects? 
 	$ DIACLEA CORRECTION: C3B.XXXII -- DV4.1N θ > f limited to after non-primary stressed V then C : *wreḱoh₂sneoh₂ > rrëfej, -snm̩ > rrëfyër; *h₂enḱel- > ënfle > fle. Not if stressed: *h₂rtḱos > *árθu > arth. 

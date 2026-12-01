@@ -1,29 +1,21 @@
 Derivation file for run '../Albanian-cfr/APIErun'; form ID 324:
-#χˈewxˈeχ# >>> *#ˈavə# ( GOLD : #ˈahə#) :
-χ ˈe w x ˈe χ 
-*#χˈɑwxˈeχ# | 0 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / [-cor,-son,+cont,βhi,βround] __
-*#χˈɑwxˈɑχ# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
-*#χˈɑwxˈɑː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#χˈɑwxˈɑː#
-*#χˈɑwhˈɑː# | 11 : x > h 
-*#ˈɑwˈɑː# | 18 : [-cor,-son,+cont] > ∅ / __ [-cons]
-*#ˈɑwɑː# | 53 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
-Archaic Proto-Albanian stage form : *#ˈɑwɑː#
-*#ˈɑwɑ# | 82 : ɑː > ɑ 
-Classical Proto-Albanian stage form : *#ˈɑwɑ#
-Middle Proto-Albanian I stage form : *#ˈɑwɑ#
-Middle Proto-Albanian II stage form : *#ˈɑwɑ#
-*#ˈɑβɑ# | 200 : w > β 
-*#ˈɑwɑ# | 203 : β > w / [-cons] __
-*#ˈawa# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#ˈawa#
-*#ˈava# | 267 : w > v / [+syl] __ ( [+back] )* [+lo] #
-Late Proto-Albanian II stage form : *#ˈava#
-*#ˈaːva# | 426 : [+prim] > [+long] / __ [+strid]
-Late Proto-Albanian III stage form : *#ˈaːva#
-*#ˈaːvə# | 558 : [-stres,-cons,-hi,afront,alo] > ə / __ #
-Proto-Tosk-SGheg stage form : *#ˈaːvə#
-Proto-Tosk stage form : *#ˈaːvə#
-*#ˈavə# | 596 : [+long] > [-long,-splng] 
-Old North Tosk stage form : *#ˈavə#
-Final form : *#ˈavə#
+#χˌew# >>> *#v# ( GOLD : #a#) :
+χ ˌe w 
+*#χˌɑw# | 0 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / [-cor,-son,+cont,βhi,βround] __
+Proto-Balkan-Indo-European stage form : *#χˌɑw#
+*#ˌɑw# | 18 : [-cor,-son,+cont] > ∅ / __ [-cons]
+Archaic Proto-Albanian stage form : *#ˌɑw#
+Classical Proto-Albanian stage form : *#ˌɑw#
+Middle Proto-Albanian I stage form : *#ˌɑw#
+Middle Proto-Albanian II stage form : *#ˌɑw#
+*#ˌɑβ# | 200 : w > β 
+*#ˌɑw# | 203 : β > w / [-cons] __
+*#w# | 239 : [-prim,-long,-cons] > ∅ / # __
+Late Proto-Albanian I stage form : *#w#
+Late Proto-Albanian II stage form : *#w#
+Late Proto-Albanian III stage form : *#w#
+Proto-Tosk-SGheg stage form : *#w#
+*#v# | 562 : w > v 
+Proto-Tosk stage form : *#v#
+Old North Tosk stage form : *#v#
+Final form : *#v#

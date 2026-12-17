@@ -1,38 +1,29 @@
-Derivation file for run '../Albanian-cfr/APIErun'; form ID 1098:
-#sˈokʷomtˈom# >>> *#kˈəndə# ( GOLD : #ɟˈakən#) :
-s ˈo kʷ o m t ˈo m 
-Proto-Balkan-Indo-European stage form : *#sˈokʷomtˈom#
-*#sˈokʷomtˈm̩# | 10 : ˈo m > ˈm̩ / __ #
-*#sˈokʷomtˈɑ# | 16 : [+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense,-lat,+cont,0distr,0delrel] 
-*#sˈokʷˈomtˈɑ# | 56 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
-*#sˈokʷˈomtɑ# | 57 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
-*#sˈɑkʷˈɑmtɑ# | 60 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
-*#ʒˈɑkʷˈɑmtɑ# | 65 : s > ʒ / # __ [+stres] ( @ )* [+syl]
-Archaic Proto-Albanian stage form : *#ʒˈɑkʷˈɑmtɑ#
-*#ʒˌɑkʷˈɑmtɑ# | 84 : [+prim] > [-prim,+syl,+son] / __ ( @ )* [+prim]
-Classical Proto-Albanian stage form : *#ʒˌɑkʷˈɑmtɑ#
-*#ʒˌɑkʷˈɑntɑ# | 97 : [+nas,-cor] > n / __ [+cor,-nas]
-*#ɟˌɑkʷˈɑntɑ# | 134 : {# j;ʒ} > {# ɟ;ɟ} 
-Middle Proto-Albanian I stage form : *#ɟˌɑkʷˈɑntɑ#
-Middle Proto-Albanian II stage form : *#ɟˌɑkʷˈɑntɑ#
-*#ɟˌɑkˈɑntɑ# | 227 : [-son,+back] > [-lab,-round] 
-*#ɟˌakˈanta# | 251 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#ɟˌakˈanta#
-*#ɟˌɐkˈanta# | 285 : [+lo,-prim,-round,+stres,-long] > [-tense,+back,-front,-cons,-lat,+cont,0delrel] / [!wfront,wlab] __ ( ( [Llat,!Lcg] ) ( [!Lback,çstrid,çcor,-cont] ( r ) ) ) [+tense,+prim]
-*#ɟɐkˈanta# | 297 : [+stres,-prim,+lo,-round,-nas,-long] > ɐ / [-back] __ [-cont,-voi] [+cont]
-*#ɟəkˈanta# | 328 : [-stres,+lo,-long] > ə / @ __ ( @ )* [+prim]
-*#ɟkˈanta# | 344 : [-stres,-cons] > ∅ / [+cons,dcor,blab,tson,nnas,llat,scont] __ [+cons,dcor,blab,tson,nnas,llat,scont] [-strid]
-*#ɟkˈãnta# | 345 : [-cons] > [+nas] / __ [+nas,+cons]
-Late Proto-Albanian II stage form : *#ɟkˈãnta#
-*#kːˈãnta# | 418 : [+cons,dcor,blab,tson,nnas,llat,scont] [+cons,dcor,blab,tson,nnas,llat,scont] > ∅ [+cons,+long,0tense]
-*#kːˈãnda# | 437 : [-cont,mlab,jfront] > [+voi] / [mlab,jfront,+nas,+cons] __
-Late Proto-Albanian III stage form : *#kːˈãnda#
-*#kːˈʌ̃nda# | 493 : [+lo,+nas,-long,-round] > [-lo,-tense,-front,+back,-cons,-lat,+cont,0delrel] 
-*#kːˈʌ̃ndə# | 561 : [-stres,-cons,-hi,afront,alo] > ə / __ #
-Proto-Tosk-SGheg stage form : *#kːˈʌ̃ndə#
-*#kːˈə̃ndə# | 562 : [+back,-round,+nas,-long] > [-lo,-back,-front,0tense,-lab,-round] 
-Proto-Tosk stage form : *#kːˈə̃ndə#
-*#kːˈəndə# | 579 : [-cons,+nas] > [-nas] 
-*#kˈəndə# | 599 : [+long] > [-long,-splng] 
-Old North Tosk stage form : *#kˈəndə#
-Final form : *#kˈəndə#
+Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 1098:
+#sˌokʷˈos# >>> *#ɟˈak# ( GOLD : #ɟˈak#) :
+s ˌo kʷ ˈo s 
+Proto-Balkan-Indo-European stage form : *#sˌokʷˈos#
+*#sˈokʷˈos# | 56 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
+*#sˈokʷos# | 57 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
+*#sˈokʷus# | 59 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
+*#sˈɑkʷus# | 60 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
+*#sˈɑkʷuh# | 64 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
+*#ʒˈɑkʷuh# | 65 : s > ʒ / # __ [+stres] ( @ )* [+syl]
+Archaic Proto-Albanian stage form : *#ʒˈɑkʷuh#
+Classical Proto-Albanian stage form : *#ʒˈɑkʷuh#
+*#ʒˈɑkʷʊh# | 126 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ɟˈɑkʷʊh# | 134 : {# j;ʒ} > {# ɟ;ɟ} 
+Middle Proto-Albanian I stage form : *#ɟˈɑkʷʊh#
+*#ɟˈɑkʷʊ# | 173 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
+*#ɟˈɑkʷu# | 180 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian II stage form : *#ɟˈɑkʷu#
+*#ɟˈɑku# | 227 : [-son,+back] > [-lab,-round] 
+*#ɟˈaku# | 251 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#ɟˈaku#
+Late Proto-Albanian II stage form : *#ɟˈaku#
+*#ɟˈakə# | 431 : [-stres,+round,-lo] > ə / __ #
+Late Proto-Albanian III stage form : *#ɟˈakə#
+*#ɟˈak# | 441 : [-back,-front,-stres] > ∅ / __ #
+Proto-Tosk-SGheg stage form : *#ɟˈak#
+Proto-Tosk stage form : *#ɟˈak#
+Old North Tosk stage form : *#ɟˈak#
+Final form : *#ɟˈak#

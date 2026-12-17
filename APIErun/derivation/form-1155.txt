@@ -1,27 +1,38 @@
-Derivation file for run '../Albanian-cfr/APIErun'; form ID 1155:
-#stˈeriχ# >>> *#ʃtˈiɾ# ( GOLD : #ʃtjˈɛrə#) :
-s t ˈe r i χ 
-*#stˈeriː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#stˈeriː#
-Archaic Proto-Albanian stage form : *#stˈeriː#
-Classical Proto-Albanian stage form : *#stˈeriː#
-*#stˈɛriː# | 126 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
-*#stˈɛri# | 127 : [+syl,+front,+hi] > [-long,-splng] 
-Middle Proto-Albanian I stage form : *#stˈɛri#
-Middle Proto-Albanian II stage form : *#stˈɛri#
-*#stˈɛrɪ# | 194 : [-stres,+front,-lo] > [+hi,-tense,-cons,-lat,+cont,0delrel] / [+cons] __
-*#stɪ̯ˈɛrɪ# | 211 : ∅ > ɪ̯ / @ __ [-round,-hi,+prim] [+cons,-lab] ( [-syl] )* [+front,-round,-cons]
-*#stˈirɪ# | 231 : ɪ̯ [afront,+stres] > ∅ [-lo,ahi,-back,+front,+tense,-cons,-lat,+cont,0delrel]
-Late Proto-Albanian I stage form : *#stˈirɪ#
-*#ʃtˈirɪ# | 282 : s > ʃ 
-*#ʃtˈiɾɪ# | 301 : r > ɾ 
-Late Proto-Albanian II stage form : *#ʃtˈiɾɪ#
-*#ʃtˈiːɾɪ# | 354 : [+prim,-lo] > [+long] / __ [+cor,+son,-long,ɣlat,ɣback] ( [-lo,-cons] ) #
-*#ʃtˈiːɾə# | 388 : {ɪ;ɪ̃} > {ə;ə̃} 
-Late Proto-Albanian III stage form : *#ʃtˈiːɾə#
-*#ʃtˈiːɾ# | 441 : [-back,-front,-stres] > ∅ / __ #
-Proto-Tosk-SGheg stage form : *#ʃtˈiːɾ#
-Proto-Tosk stage form : *#ʃtˈiːɾ#
-*#ʃtˈiɾ# | 599 : [+long] > [-long,-splng] 
-Old North Tosk stage form : *#ʃtˈiɾ#
-Final form : *#ʃtˈiɾ#
+Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 1155:
+#stˈeriscˈettm̩# >>> *#ʃtəɾhjˈɛtə# ( GOLD : #ʃtˈiɾet#) :
+s t ˈe r i s c ˈe t t m̩ 
+Proto-Balkan-Indo-European stage form : *#stˈeriscˈettm̩#
+*#stˈeriscˈettɑ# | 16 : [+nas,+syl] > [+back,+lo,-cons,-nas,-ant,-lab,-cor,+tense,-lat,+cont,0distr,0delrel] 
+*#stˈericsˈettɑ# | 42 : s [-cont,-cor] ∅ > ∅ [-cont,-cor,+cons,0distr,0tense] s/ # ( ( @ )* [+son] ) __
+*#stˈerixˈettɑ# | 50 : [-cont,-cor,pant] s > [+cont,-front,!pback,!phi,-lo,0delrel] ∅
+Archaic Proto-Albanian stage form : *#stˈerixˈettɑ#
+*#stˈerəxˈettɑ# | 71 : [-prim,+front] > ə / @ [-syl] __ [+cons] [+syl]
+*#stˌerəxˈettɑ# | 84 : [+prim] > [-prim,+syl,+son] / __ ( @ )* [+prim]
+Classical Proto-Albanian stage form : *#stˌerəxˈettɑ#
+*#stˌɛrəxˈɛttɑ# | 126 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian I stage form : *#stˌɛrəxˈɛttɑ#
+*#stˌɛrxˈɛttɑ# | 160 : [-stres,-lo] > ∅ / r __ [-son,-lab] [+syl]
+Middle Proto-Albanian II stage form : *#stˌɛrxˈɛttɑ#
+*#stˌɛrxˈɛtta# | 251 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#stˌɛrxˈɛtta#
+*#ʃtˌɛrxˈɛtta# | 282 : s > ʃ 
+*#ʃtˌɛrxˈɛːtta# | 293 : ˈɛ > ˈɛː / [rson,rnas] __ ( [+cor,-lat,-nas] ) [-delrel,-hi,-voi] [+son]
+*#ʃtˌɛrxˈɛːta# | 298 : [-son,acont,blab,chi] > ∅ / __ [-son,acont,blab,chi]
+*#ʃtˌɛɾxˈɛːta# | 301 : r > ɾ 
+*#ʃtɪɾxˈɛːta# | 333 : [-prim,+front,-lo,-long] > ɪ / [+cons,-son,-hi] __ [-nas,+cons] ( @ )* [+prim]
+Late Proto-Albanian II stage form : *#ʃtɪɾxˈɛːta#
+*#ʃtɪɾxˈiəta# | 382 : [+long,-hi,-lo,-tense,+prim] ∅ > [+hi,-long,+tense,-splng,-cons,-lat,+cont,0delrel] ə
+*#ʃtɪɾxˈie̯ta# | 385 : [ihi,itense,+syl,afront,bback,uround] [-back,-front,-cons] > [+hi,+tense,-cons,-lat,+cont,0delrel] [-syl,+tense,afront,bback,uround,ulab,0stres,0prim,-cons,-lat,+cont,0delrel]
+*#ʃtəɾxˈie̯ta# | 388 : {ɪ;ɪ̃} > {ə;ə̃} 
+Late Proto-Albanian III stage form : *#ʃtəɾxˈie̯ta#
+*#ʃtəɾxjˈɛta# | 458 : [cprim,-round] e̯ > j [cprim,-tense,-cons,-lat,+cont,0delrel]/ # ( ( @ )* [+syl] ( @ )* ) __
+*#ʃtɾxjˈɛta# | 532 : [-hi,-stres] > ∅ / [-syl] __ [+son,+cons,-nas] ( [+cons] ( @ )* ) #
+*#ʃtɾ̩xjˈɛta# | 540 : [+cons,+son,-nas] > [+syl,-stres,-prim,+son] / [mson,mlab,mnas] __ ( [+cons] ( @ )* ) #
+*#ʃtɾ̩xjˈɛtə# | 561 : [-stres,-cons,-hi,afront,alo] > ə / __ #
+Proto-Tosk-SGheg stage form : *#ʃtɾ̩xjˈɛtə#
+*#ʃtɾ̩hjˈɛtə# | 566 : x > h 
+Proto-Tosk stage form : *#ʃtɾ̩hjˈɛtə#
+Old North Tosk stage form : *#ʃtɾ̩hjˈɛtə#
+*#ʃtəɾ̩hjˈɛtə# | 606 : ∅ > ə / __ [+cons,+syl]
+*#ʃtəɾhjˈɛtə# | 607 : [+syl,-cons] [+cons,+syl,aprim,bstres] > [aprim,bstres] [-syl,0stres,0prim]
+Final form : *#ʃtəɾhjˈɛtə#

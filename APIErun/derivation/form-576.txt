@@ -1,35 +1,37 @@
-Derivation file for run '../Albanian-cfr/APIErun'; form ID 576:
-#wisɟʰiˈeχ# >>> *#vˈiʃə# ( GOLD : #vˈiθɛ#) :
-w i s ɟʰ i ˈe χ 
-*#wisɟʰiˈɑχ# | 1 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / __ [-cor,-son,+cont,βhi,βround]
-*#wisɟʰjˈɑχ# | 4 : [+hi,-prim] > [-syl,0stres,0prim] / __ [+syl]
-*#wisɟʰjˈɑː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#wisɟʰjˈɑː#
-*#wisɟjˈɑː# | 31 : ɟʰ > ɟ / @ __ [-cons]
-*#wiɟsjˈɑː# | 42 : s [-cont,-cor] ∅ > ∅ [-cont,-cor,+cons,0distr,0tense] s/ # ( ( @ )* [+son] ) __
-*#wissjˈɑː# | 48 : [-cont] > s / @ __ s [-syl]
-*#wˈissjˈɑː# | 56 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
-*#wˈissjɑː# | 57 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
-Archaic Proto-Albanian stage form : *#wˈissjɑː#
-*#wˈissjɑ# | 85 : ɑː > ɑ 
-*#wˈiːssjɑ# | 88 : [+hi,+front,+syl] > [+long] / __ [-syl]
-Classical Proto-Albanian stage form : *#wˈiːssjɑ#
-*#wˈissjɑ# | 127 : [+syl,+front,+hi] > [-long,-splng] 
-Middle Proto-Albanian I stage form : *#wˈissjɑ#
-Middle Proto-Albanian II stage form : *#wˈissjɑ#
-*#βˈissjɑ# | 203 : w > β 
-*#βˈissɑ# | 209 : {s j;s k j;# k j} > {s;s c;# c} 
-*#βˈissa# | 251 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#βˈissa#
-*#βˈiʃʃa# | 282 : s > ʃ 
-*#βˈiʃa# | 298 : [-son,acont,blab,chi] > ∅ / __ [-son,acont,blab,chi]
-Late Proto-Albanian II stage form : *#βˈiʃa#
-*#βˈiːʃa# | 429 : [+prim] > [+long] / __ [+strid]
-*#vˈiːʃa# | 436 : [+lab,-son,+cont] > [+strid] 
-Late Proto-Albanian III stage form : *#vˈiːʃa#
-*#vˈiːʃə# | 561 : [-stres,-cons,-hi,afront,alo] > ə / __ #
-Proto-Tosk-SGheg stage form : *#vˈiːʃə#
-Proto-Tosk stage form : *#vˈiːʃə#
-*#vˈiʃə# | 599 : [+long] > [-long,-splng] 
-Old North Tosk stage form : *#vˈiʃə#
-Final form : *#vˈiʃə#
+Derivation file for run '../Albanian-diachrony/Albanian-CFR/APIErun'; form ID 576:
+#wˈojɢɑlˈos# >>> *#vəɡˈalˠ# ( GOLD : #vˈɛɡəl#) :
+w ˈo j ɢ ɑ l ˈo s 
+Proto-Balkan-Indo-European stage form : *#wˈojɢɑlˈos#
+*#wˈojɢˈɑlˈos# | 56 : [+syl] > [+prim,+stres,+syl,+son] / __ ( [-syl] )* [-hi,+prim] ( [-syl] )* #
+*#wˈojɢˈɑlos# | 57 : [-hi,+prim] > [-stres,-prim,+syl,+son] / [+prim] ( @ )* __ ( [-syl] )* #
+*#wˈojɢˈɑlus# | 59 : o > u / [+syl] ( @ )* __ ( [-syl] )* #
+*#wˈɑjɢˈɑlus# | 60 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
+*#wˈɑjɢˈɑluh# | 64 : s > h / [-cons] __ ( [-cons] ( @ )* ) #
+Archaic Proto-Albanian stage form : *#wˈɑjɢˈɑluh#
+*#wˌɑjɢˈɑluh# | 84 : [+prim] > [-prim,+syl,+son] / __ ( @ )* [+prim]
+*#wˌɑjɡˈɑluh# | 91 : [-cont,+back] > [+hi,-lo] 
+Classical Proto-Albanian stage form : *#wˌɑjɡˈɑluh#
+*#wˌɑjɡˈɑlʊh# | 126 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian I stage form : *#wˌɑjɡˈɑlʊh#
+*#wˌɑjɡˈɑlʊ# | 173 : [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
+*#wˌɑjɡˈɑlu# | 180 : [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
+Middle Proto-Albanian II stage form : *#wˌɑjɡˈɑlu#
+*#βˌɑjɡˈɑlu# | 203 : w > β 
+*#βɪ̯ˌɑɡˈɑlu# | 229 : ∅ [-round,-hi,+stres] j > ɪ̯ [+syl,+son] ∅/ __ ( [+cons] ( @ )* ) #
+*#βˌeɡˈɑlu# | 231 : ɪ̯ [afront,+stres] > ∅ [-lo,ahi,-back,+front,+tense,-cons,-lat,+cont,0delrel]
+*#βˌeɡˈalu# | 251 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#βˌeɡˈalu#
+*#βˌeɡˈalˠu# | 260 : l > lˠ / [+back] [+lo] __ [+lab]
+*#βɪɡˈalˠu# | 333 : [-prim,+front,-lo,-long] > ɪ / [+cons,-son,-hi] __ [-nas,+cons] ( @ )* [+prim]
+Late Proto-Albanian II stage form : *#βɪɡˈalˠu#
+*#βəɡˈalˠu# | 388 : {ɪ;ɪ̃} > {ə;ə̃} 
+*#βəɡˈaːlˠu# | 428 : [+prim] > [+long] / __ [+cons,+son,-nas]
+*#βəɡˈaːlˠə# | 431 : [-stres,+round,-lo] > ə / __ #
+*#vəɡˈaːlˠə# | 436 : [+lab,-son,+cont] > [+strid] 
+Late Proto-Albanian III stage form : *#vəɡˈaːlˠə#
+*#vəɡˈaːlˠ# | 441 : [-back,-front,-stres] > ∅ / __ #
+Proto-Tosk-SGheg stage form : *#vəɡˈaːlˠ#
+Proto-Tosk stage form : *#vəɡˈaːlˠ#
+*#vəɡˈalˠ# | 599 : [+long] > [-long,-splng] 
+Old North Tosk stage form : *#vəɡˈalˠ#
+Final form : *#vəɡˈalˠ#

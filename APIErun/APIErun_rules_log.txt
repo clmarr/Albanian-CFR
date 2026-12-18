@@ -80,14 +80,12 @@ t > n / n __ [+lo] ( [-syl] )* #
 [-cont,khi,kback,-lab,tvoi] j > ∅ [-son,-delrel,tvoi,-cont,+cons,0tense]
 {c;ɟ} > {t͡ʃ;d͡ʒ} 
 [-cont,-cor] s > [+cont,0delrel] ∅
-[+syl,+long] > [+prim,+stres,+syl,+son] / [+prim] [-syl,-lat] __ [-syl] ( [-syl] )* [+syl]
-[+syl] > [+prim,+stres,+syl,+son] / [+prim] [-syl,-lat] __ [-syl] [-syl] ( [-syl] )* [+syl]
-[+prim] > [-prim,+syl,+son] / __ ( @ )* [+prim]
+[+prim,-long] [-syl] [+syl,aback,!ahi] > [-prim,+syl,+son] [-syl,0stres,0prim] [+prim,+stres,+syl,+son]/ __ ( [-syl] ) [+cor,+son,-nas] ( [-syl] )* [+syl] ( [-syl] )* #
+r > r r / [+lab,+cont,-syl,+voi] [+syl,+back,-hi] __ [+syl,+back,-hi] @
 ɑː > ɑ 
 [+long,+lo] > [+round,+lab] / __ ( [-syl] )* [+syl]
 ˈi > ˈe / __ ( [-cont] ) [-delrel] [+cont]
 [+hi,+front,+syl] > [+long] / __ [-syl]
-r > r r / [+lab,-syl] [+stres] __ [+prim]
 n > b / m __ [+syl]
 [-cont,+back] > [+hi,-lo] 
 w > ∅ / [-syl] __
@@ -173,9 +171,8 @@ b > β / [-cons] __ ( [+son,+cons] ) [+syl]
 [+syl,-round] > [+long] / @ __ [-son] ( [+cont,-syl] [-cont,-son] ( @ )* ) #
 [-son,-strid] > ∅ / __ ( [+cont,-syl] [-cont,-son] ( @ )* ) #
 ˈy > ˈi / __ #
-[+syl,bprim] w [+syl,+hi,+front,!bprim] > [-stres,-prim,+syl,+son] ∅ ˈyː/ __ [acont,!acons]
-[+syl,-lo,bprim] w [+syl,+hi,+front,!bprim] > [-stres,-prim,+syl,+son] ∅ ˈyː/ __ #
-[+syl] w [+syl,+hi,+front] > ˌyː/ __ [ccons,!ccont]
+[+syl,bprim] w [+syl,+hi,+front,!bprim] > [-stres,-prim,+syl,+son] ∅ ˈyː
+[+syl] w [+syl,+hi,+front] > ˌyː
 [-hi,-lo,+front,+prim] [+cont,+lab,βcons,!βson] > [+round,+lab,-lo,-tense,+long,-cons,-lat,+cont,0delrel] ∅/ [+son,+cons] __ ( [-stres] ) [+voi,+cons,+cont] [-cons]
 [+delrel,+ant,+cor] > [+cont,+distr,-strid,-hi,-front,0delrel,+cor] 
 [+round,+syl] > [+tense,-cons,-lat,+cont,0delrel] 
@@ -297,6 +294,7 @@ s > ʃ
 [+stres,-prim] > [+long] / [+nas] __ [+cor,-delrel]
 [+stres,-prim,+lo,-round,-nas,-long] > ɐ / [-back] __ [-cont,-voi] [+cont]
 [-son,acont,blab,chi] > ∅ / __ [-son,acont,blab,chi]
+[+prim,-hi,-lo] > [+long] / # ( [-syl] )* [+cont,-syl] __ [+cons,+son,-lab] ( [-stres,-lo] ) #
 r > rː / # __ [+lo] [+cons,-cor]
 r > rː / # __ [+round,-lo]
 r > ɾ 
@@ -438,6 +436,7 @@ u lˠ > ə lː / # ( h ) ( [+hi] ) [+syl] [nnas,!nstrid] [+back,-cont] __
 [-cont,mlab,jfront] > [+voi] / [mlab,jfront,+nas,+cons] __
 [-prim] > ə / # ( ( [-syl] )* [-prim] ( [-syl] )* )* [-syl] __ [-syl] ( ( [-syl] )* [-prim] ( [-syl] )* )* #
 [+hi,-round,-tense,+nas] > [+tense,+lo,-hi,-cons,-lat,+cont,0delrel] 
+[-stres] > [-long,-splng] / __ #
 [+lo,+syl,-round] j > [-lo,+front,-back,-tense,+long,-cons,-lat,+cont,0delrel] ∅/ __ #
 [-back,-front,-stres] > ∅ / __ #
 [+cor,-lat,-long,+son] > ∅ / [-son] [-prim] [+cor,+son] [+prim,-long,-back] ( [-cons,-hi] ) __ #
@@ -449,11 +448,9 @@ j [-stres,-back] > ɛ/ [+syl] ( [-syl] )* [-lo] __ #
 [+lo,-stres] j > ∅/ __ [+lo,-round] #
 [-prim,+round,+syl] > [-back,-front,-lab,-round,-hi,0tense,-lo] / [-round,+syl] ( [-syl,-lab] )* __ lˠ @
 [+hi,+front,-prim] > [-front,+back,+round,+lab] / [+back,-cont] __ #
-[-stres,-hi] [+syl,aprim] > ∅ [along]
-[+stres] [+prim] > ∅ [+long]
-[+prim] [-prim] > [+long] ∅
-[+stres] [-stres] > [+long] ∅
-[-stres] > ∅ / [+syl] ( [-hi,+voi,-cons,-syl] ) __
+ə > ∅ / __ [+syl]
+[-prim,-hi] [+syl] > ∅ [+long]
+[+stres] [-prim] > [+long] ∅
 [cprim,+round] o̯ > w [cprim,-tense,-cons,-lat,+cont,0delrel]/ # ( ( @ )* [-cons] ) __
 [cprim,+round] e̯ > w [cprim,-tense,-cons,-lat,+cont,0delrel]/ # __ [-hi]
 [cprim,-round] e̯ > j [cprim,-tense,-cons,-lat,+cont,0delrel]/ # ( ( @ )* [+syl] ( @ )* ) __
@@ -525,7 +522,7 @@ d > ∅ / __ l
 j [+lo,-prim] > ɛ/ [+cons] __ #
 i > j / __ [+syl]
 rː > r 
-[+lo,-stres] > ə / [+cons] [+son,+cons,-nas,-lat] __ #
+[+lo,-stres,-long] > ə / [+cons] [+son,+cons,-nas,-lat] __ #
 ɐ > ə / [+cons] [+cons] __
 [-lo,-stres,-nas] > ∅ / [+cons] [+son,+cons,-nas] __ ( [+cons] ( @ )* ) #
 [-prim,-back,-long,+stres] > ∅ / [+cons] [+son,+cons,-lat] __ [+cont,-voi,-front]
@@ -559,7 +556,7 @@ l > ʎ / [-cont,+hi] __
 [+syl,-tense] > [-lo] 
 [+lo,-round] > [+front,-back] 
 [+lo,-stres] > ɛ / [+cons] [+son,+front,-nas] __
-[-stres,-cons,-hi,afront,alo] > ə / __ #
+[-stres,-cons,-hi,-long,afront,alo] > ə / __ #
 [+back,-round,+nas,-long] > [-lo,-back,-front,0tense,-lab,-round] 
 [+back,-cons,-hi] > [-back,+front,+lo,-round,-lab,+tense,-cons,-lat,+cont,0delrel] / [+round] __
 w ˈɛ [-syl,-cons] > w ˈɛː

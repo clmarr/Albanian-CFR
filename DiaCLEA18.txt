@@ -1511,6 +1511,9 @@ $DIACLEA CORRECTION A2.CX.ɐT -- reduction of unround countertonic a to ɐ befor
 $DIACLEA CORRECTION A2.XXX Middle Proto-Albanian II -- degemination of obstruents. They count as geminates if they share place of articulation and continuancy (so homorganic plosive - affricate is a geminate). Broad place of articulation considered -- labials as one category, coronals as one category, dorsals as one category. Second element is the one kept. TODO may need to move this around
 [-son,acont,blab,chi] > ∅ / __ [-son,acont,blab,chi]
 
+$ DIACLEA CORRECTION A1.LXV -- lengthening of first syllable penults or monosyllables if after continuant and before non-labial sonorant consonants. Counterbled by r-tapping. 
+[+prim,-hi,-lo] > [+long] / # ([-syl])* [+cont,-syl] __ [+cons,+son,-lab] ([-stres,-lo]) # 
+
 $ DIACLEA CORRECTION A2.LIII  -- lengthening of r before initial non-low round vowels (perhaps via a phonetic w), and before low before non-coronal cons
 r > rː / # __ {[+lo] [+cons,-cor];[+round,-lo]}
 

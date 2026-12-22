@@ -201,9 +201,11 @@ d > ∅ / @ [+syl,-cons] __  [-voi,sstrid,-sfront]
 $ DIACLEA CORRECTION A1.LXIII posttonic penultimate obstruents and *l (kashtë) deleted before s if followed by asyllabic
 [lson,llat] > ∅ / [+prim] __ s ([-syl])+ ([-prim] (@)*)* # 
 
-$DIACLEA CORRECTION A1.XXXXVIII.cs -- before rest of A1.XXXXVIII, which would counterfeed it, intervocalic c/ɟ s > c/ɟ after unround consonants [djath, dredh, etc.], > ss after round consonants [push]. 
+$DIACLEA CORRECTION A1.XXXXVIII.cs -- before rest of A1.XXXXVIII, which would counterfeed it, 
+	$ intervocalic c/ɟ s > (s/z) ts/dz after unround consonants [djath, dredh, etc.], 
+	$ > ss after round consonants [push]. 
 [+front,-cont] > s / [+round] __ s
-s > ∅ / [+syl] [+front,-cont] __ [+syl]
+∅ [+front,-cont] s > s [-front,-hi,+cor,+ant,+delrel,+strid,-distr] ∅ / [+syl] __ [+syl]
 
 
 $DV4.3Q3 (=DV1746K3) -- effacement of stops before t, which I infer should be bled by DV4.3I3 (see notes for that rule) 
@@ -362,8 +364,8 @@ $ perhaps check also Schumacher 2013 = Schumacher, Stefan. 2013. Historische Pho
 $ first part was originally (before 8/5/23): (k) s > ʃ 
 $ this had to be changed to sidestep then-current input-side issues in DiaSim. TODO consider restoring when this is resolved. 
 $s > ʃ
-	$DIACLEA CORRECTION 11.27.26 -- only word initial. 
-s > ʒ / # __ [+stres] (@)* [+syl]
+	$DIACLEA CORRECTION 11.27.26 -- only word initial. E1.IX -- goes to ʑ, not ʒ. 
+s > ʑ / # __ [+stres] (@)* [+syl]
 
 $DV4.3K2 *tp- > ft- (perhaps after some schwa losses?) 
 $using φ  for reasons explained in formalization for DV4.3K1 
@@ -727,8 +729,7 @@ $ March 31 bandaid -- including o > ɒ ruleǃ
 $ DV4.2F4: Lat. i- merges with PPAlb *ʒ as PAlb *ɟ; PPAlb *ʒ as PAlb *ɟ as implementing DV4.2F1. 
 	$Seems some Christian items have this though: iohannem > Gjon. Perhaps entered with ʝ or ɟ. 
 $DIACLEA CORRECTION E1.IX -- j/ʒ > ɟ, De Vaan's DV4.2.F4, is broken into a ʒ  merger stage (maybe really ʝ) and a ɟ stage, with j/ʒ > ʝ in late CPA or MPA, but ʝ > ɟ not until LPA II, since it patterns as ʝ in the n-gemination rule 
-{# j;ʒ} > {# ɟ;ɟ}
-$j > ʒ / # __ 
+j > ʑ / # __ 
 
 $----- early aspects of vowel reduction and falls ----- 
 
@@ -832,18 +833,41 @@ $DIACLEA CORRECTION E1.VII -- moved to CPA -- Middle Proto-Albanian k > j DV1744
 	$ Apr '26 -- coronal contexts for ç reformed: now it's just after coronal continuant, or labial stop. Case of troftë is a likely later loan also on the basis of its vocalic outcome. As such must come before deltacism. Separate rule for labial continuants. Prior version:	[+back,+cons] > ç / {[+lab] ([+lat]);[+cor] ([-prim]) [+cor,+cont]} [+syl] __ [+cor,-voi,-cont]
 [+back,+cons] > ç / {[-cont,+lab] (l);[-lat,+cont,-front]} [+syl] (n) __ [+cor,-voi,-cont]
 
-
 $ DIACLEA CORRECTION E1.X decoupled nj and other Cn > n simplifications. Handling gn phenomena elsewhere, on the basis of cognatus > kunat, fuskina > fuzhnjë, etc. Furthermore in Romanian words in original -ŋn- reflect in mn or even m- (agnellus > miel) . kn and gn phenomena are now to be handled either in tandem with k/g(V-stres)t phenomena, or before APA. BLEEDS DV1740E3/C1A.XX for ln > l: and nn > n:. 
 [+nas,-lab] [+hi,+front,+cont,-syl] > ɲ
+
+
+$DIACLEA CORRECTION D3.XVIII.2 recurrence of a-mutation with new contexts. Feeds DV2.2.1C5 under current formulation per D3.XVIII, counterbled by DV1740E3
+$ SUPPRESSED [+prim,+front,-tense,-round,-hi] > ˈæ / # ([mnas,mcont])* __ {[+cor,+cont,-son];[+cor,+cont,-nas] ([mnas,mcont,mvoi])+} [alo,-around,+syl]
+
+$DIACLEA CORRECTION D3.XVIII.December -- a-mutation rethought (!!) 
+	$ occurs in: # (no countertonic or tonic stressed vowels) C1 ˈɛ/ˈɪ C2 (ə?) C3 a/u
+		$ C1 -- a consonant, likely obstruent 
+			$ k: Latin cerrum > qarr , circus > qark, circulus > qarkull; PIE dissk₂elnm̩ > dəskˈelna > çalë 
+			$ ʑ < s : PIE sek¹stm̩ > ʑesta > gjashtë; ʑelpa > gjalpë; serponos > ʑerpanuh > gjarpër 
+			$ d: dek¹seh₂ > dest͡sa > djathë; h₂endek¹su > andˈɛst͡su > ndjath 
+			$ p: pelh1mos > pjalm
+			$ m: melitm̩ > mˈɛlətɑ > mjaltë 
+			$ d͡ʒᵝ : gʷher(m/n)os > zjarm, zjarr 
+		$ C2: non-nasal coronal continuant -- s, l, r 
+		$ C3: (non-palatal) sonorant or voiceless stop -- n, m, t, t͡s, k, p
+	$ occurs at this point before the loss of the n in ln cases like çalë 
+[+prim,-round,-tense] > ˈæ / # ( ( [-syl] )* [-stres] ( [-syl] )* )* [+cons] __ [+cor,+cont,rson,!rstrid,-nas] ( ə ) [mson,mcont,mvoi,-front] [+back,+syl]
 
 $DV2.2.1C5: Latin short e > a in "q, sh" __ "rr, l". No explicit word on the dating of this except that it is between post-Latin PPAlb, and PAlb; the forms used (q, sh,... rr, l) suggest a later date but at first inspection it seems to precede the merger of ae to short e (caelum > qiell) which certainly must have been before k > q (=[c]). So it is placed right after "rr, l" emerged (with what would become dark l now being long l, and rr being long r)
 $Per its current placement after ietation, a j is imposed, and ˈɛ is used. 
 $no clear way to block this for PPAlb *e, so this will need to be fixed if errors arise (TODO) 
 $ DIACLEA CORRECTION C3B.XX.i-- DV2.2.1C5 e > a now only before long coronals, short l hits too many wrong items, no evidence of this before lˠ either. (prev:  __ { rː;[+lat] }) 
 $ DIACLEA CORRECTION C3B.XX.ii-- D4.VIII -- cer: > car: reinterpreted as cɛ{r,ɾ} > caR only before back element -- u or k relevant -- cark, carr, carkull. The original version causes too many false positives -- luqerre not luqarre etc. 
-$DIACLEA CORRECTION D3.XVIII.1 a--mutation consolidated with DV2.2.1C5 e > a in q, sh __ r, l phenom. It is an e > ja rule, perhaps via æ (cf. Slav æzu > jaz). SHOULD HIT: qark qarkull qarr, shalë, sharrë; (via post-labial j deletion) kwetwōr[-es,-eh₂] > kʷˈetra ? ugh -- but also kelna > qalë; perhaps zjarr (but not zjarm), perhaps gjashtë and shatë (not shtatë), if initial perhaps jashtë, jashtëm, kʷerika > sarkë.  
-[+prim,-round,-tense] > j ˈæ / # [+cons,sant,sstrid] __ [+cor,-nas] [-syl,nson,nvoi,ncont,rcor,!rback] [+back]
-{# ˈæ;# ˌæ;ˈæ;ˌæ} > {# j ˈa;# j ˌa;ˈa;ˌa}
+$DIACLEA CORRECTION D3.XVIII.1 a--mutation consolidated with DV2.2.1C5 e > a in q, sh __ r, l phenom. 
+	$ It is an e > ja rule, perhaps via æ (cf. Slav æzu > jaz). 
+		$ see also D3.XVIII.December SHOULD HIT: qark qarkull qarr, shalë, sharrë; (via post-labial j deletion) kwetwōr[-es,-eh₂] > kʷˈetra ? ugh -- but also kelna > qalë; perhaps zjarr (but not zjarm), perhaps gjashtë and shatë (not shtatë), if initial perhaps jashtë, jashtëm, kʷerika > sarkë.  
+$ FIRST PART SUPPRESSED [+prim,-round,-tense] > j ˈæ / # [+cons,sant,sstrid] __ [+cor,-nas] [-syl,nson,nvoi,ncont,rcor,!rback] [+back]
+	$ USURPED {# ˈæ;# ˌæ;ˈæ;ˌæ} > {# j ˈɑ;# j ˌɑ;ˈa;ˌɑ}
+	$ D3.XVIII.December.2 -- at this point what we actually have is æ and ˌæ to ɑ, while primary stressed ˈæ to ea̯ , as also in Proto-Romanian
+		$ jæɑ to ja, and æɑ to ɑɑ non-initially tho 
+{j ˈæ ɑ;ˈæ;ˌæ;æ} > {j ˈɑ;ˈe a̯;ˌɑ;ɑ} 
+ˈe a̯ > ˈɑ / @ __ ɑ 
 
 $DV1740E3 -- Lat ll > PAlb l. As [l] is a resonant, this will be totally bled by DV1740F2 if not placed before it.
 $merge with DV1740E1: PPAlb ln > PAlb l; placement for the same counterbleeding reasons.  
@@ -910,7 +934,7 @@ $DIACLEA CORRECTION A2.CLV -- Middle Proto-Albanian II pretonic ɒ unrounded aft
 $ [+lo,-prim] > [-round,-lab] / [+back,+cons] __
 
 $DIACLEA CORRECTION A2.XXXV -- hiatus j insertion between front vowel __ low vowel in Middle Proto-Albanian I, just before pre-palatal ɪ-raising (which it seems to feed)̠.  As of 11/13/25, this now only happens after stressed {incl. secondary stressed} i/e. Counterbled by ɒ̄ raising
-∅ > j / [+front,+syl,-lo] __ [+lo] 
+∅ > j / [+front,+syl,-lo] __ [+syl,+lo] 
 
 $DIACLEA CORRECTION A2.LXXXI -- deletion of intercountertonic n in a somewhat idiosyncratic context with weird classes at play -- see file "intercountertonic denasalization.doc" # ({k,w}) [-prim,-lo] __ {k,p,t,w} [-prim] (n) {d,t,lˠ} [+prim] . Effects: convent-ā > kuvendoj, invit-ā- > ftoj, ventil-ā- > ftilloj, content-ā- > kutëndoj , comput-ā- > kupëtoj. Took way too long on this one. Bleeds A1.IV.
 [+nas] > ∅ / # ([+back,-syl]) [-prim,-lo] __ [-syl,tcons,!tcont,!tvoi] [-prim] ([-syl]) [+cor,llat,lcont] [+prim]
@@ -1022,8 +1046,8 @@ $		$R T1 T2 > R T2 ː excarpt-ā- > shkartoj , canticellum > këngjel,
 [+cons] > ∅ / [+cons] __ [-son]
 
 $DIACLEA CORRECTION A2.CLXXVIII bleeding MPA II vowel reductions, retraction off of V́V-# finals, with countertonic stress preserved on this if the syllable stress is being retracted onto is not a low vowel before a nasal. This retraction will tense ɐ > ɑ. Retractions does not happen away from ˈi though -- as seen in Latin etyma (kˌulumbenˈijɑ > kullumbëri; Shutrrí, etc...), Greek etyma (ɡˌenˈijɑ > gjëri/gjini; kˌɛrɑsˈijɑ > qershi; magji, etc.), with plausible native examples too (thëri). This and or it doesn't happen across j (Sanctu Andreas > Shënëndre; rrufe ...). 
-[+syl] > [+prim,+tense] / __ ([-syl])* [+prim] ([-cons,-syl,-front]) [+syl] ([-syl])* # 
-[+prim] > [-stres] / [+lo,+prim] [-nas] ([-syl])+ __ ([-cons,-syl]) [+syl] ([-syl])* #
+[+syl] > [+prim,+tense] / __ ([-syl])* [+prim] (([-cons,-syl,-front]) [+syl] ([-syl])*) # 
+[+prim] > [-stres] / [+lo,+prim] [-nas] ([-syl])+ __ (([-cons,-syl]) [+syl] ([-syl])*) #
 
 $DIACLEA CORRECTION A1.XV-- reduction in # ([-son])* [-delrel,-voi] __ r ([-syl]) [+prim]... 
 	$-round to handle monosegmentality of kw for now. NOTE likely remove.
@@ -1148,7 +1172,7 @@ $ per A1.VI.w, i-mutation across labials now only happens across -lab j- medial 
 $TODO -- maybe make this triggered by reduction of unstressed front vowels to yod... 
 $∅ > ɪ̯ / [-lab] __ [-round,-hi,+prim]  [+cons] ([-syl])* [+front,-round,-cons]
 $∅ > ɪ̯ / [-lab] __ [-round,-hi,+prim] {[+cons,-lab] ([-syl])* [+front,-round,-cons];[+cons,+lab] ([-syl])* j}
-∅ > ɪ̯ / @ __ [-round,-hi,+prim] {[+cons,-lab] ([-syl])* [+front,-round,-cons];[+cons,+lab] ([-syl])* j}
+∅ > ɪ̯ / @ __ [-round,-hi,+prim] {[+cons,-lab] ([-syl])* [+front,-round,-cons,-lo];[+cons,+lab] ([-syl])* j}
 
 $^ DIACLEA CORRECTION C3B.III: I-mutation is BLOCKED by preceding labials [seeing through lateral], and also no evidence it occurs word-initially, plenty of evidence it doesn't. This can be captured by specifying [-lab] for a prior for the i-mutation trigger because requiring a specification excludes the word boundary being there.  TODO CONSIDER MERGING THIS INTO A2.II  -- Jan 15 , consoldiating with A2.II 
 
@@ -1192,7 +1216,10 @@ $ DIACLEA CORRECTION A2.II -- disappearance of j/iota after labials before round
 				$ version prior to March 24 2026 - -[+front,-syl,-cons] > ∅ / [+cons,+lab] __ [eprim,-eround]
 					$ reform reasons -- see file "i-mut blockin reform Mar 24 2026"
 
-
+$DIACLEA CORRECTION  D3.XVIII.December.3 -- ea from a-mutation to je in anterior __ r n/m/r : qerm, tjerrë, tjerr; 
+	$ (feeding A2.II.a.ii) merrë 
+		$ doesnțt happen after s -- could be sign that s has retracted at this point. 
+ˈe a̯ > ˈe / [+ant,-strid] __ r [+son,+cons]
 
 $DIACLEA CORRECTION A2.II.a.i -- deletions before unstressed round vowels  operating before u to delete j in rj, if after a vowel that is not the first non-initial vowle in the word (not the firstː en-boreanu > murrë) . Not the Vrja cases that ultimately become -e, after some i-mutation. Seems evident in Romanian too -- cerasiarium > cireșar, armissarius > armăsar, februarius > făurar, sagittārius > săgetător, sarcinarius > sa(r/l)ciner. All relevant etyma have a round vowel before the \protoform{rj} (in fact, it is always \protoform{\MPAaa} or \protoform{\MPAlaxO} which merges into it).  This does not operate after non-round vowels -- ɟʰorios > derr -- or after *w -- aureolus > rryell. Bleeds A2.LXVI.1
 [+front,-syl,-cons] > ∅ / [-syl] [+syl] ([-syl])* [-cons] r __ [-prim,+round]
@@ -1266,10 +1293,14 @@ $ɪ̯ [-hi,+stres] > ∅ [-lo,-back,+front,+tense]
 $RESOLVING DIACLEA CORRECTION C8.I : remaining ɪ̯ > j
 ɪ̯ > j
 
+
 $DIACLEA CORRECTION A2.XIV. Latin /s/ voices to /z/ rather than going to /ʃ/ before at least m  (exmulgia > zmojle, crisma > krezëm, crismāre > krezmoj}, and β if not initial {exvigilāre > zgjoj}, and g including if initial {scabies >zgjebe, scoria > zgjyrë} but not /l/ (slucus > shluk). Right now maximally assume it happens before all voiced consonants. Has to happen after i-mutation (if that's source of hte voicing scabies and scoria) and the syncope ofthe -i- exvigilare > zgjoj, altho this case may be explained otherwise, since there is no zhg- in Alb? Vs. prozhëm which voices later, in a way that doesnt bleed s > ʃ in LPA I. Doesn't happen to Slavic vocab tho -- placed just before LPA I (11/26). {note that zgjoj does not have h-prosthesis, which does suggest a different fate than exrimare > hermoj}. 
 $s > z / __ [+voi,+cons,-lat]
 s > z / @ __ [+voi,+lab,-syl]
 s > z / __ [-syl,+voi,-lab,-lat]
+
+$ DIACLEA CORRECTION D3.XVIII.December.4 ea (or ia < ea) > ja at this time, not feeding i-mutation, or A2.XIV s > z phenomena. 
+[+front,+prim] a̯ > j ˈɑ
 
 $DIACLEA CORRECTION A2.XXXII  -- w~β deleted after non-velar voiceless obstruents early. Bled by A2.XIV aparently. May bleeds post-w progressive rounding in this period. 
 {w;β} > {∅;∅} / [-back,-voi] __
@@ -1380,9 +1411,6 @@ $DIACLEA CORRECTION A2.LXXX.ɔ.0 -- early passage of ˈɒ > ɔ in Cason __ C-aso
 
 $DIACLEA CORRECTION A2.CLII -- before LPA Alb-internal metathesis, l > lˠ in ɒ __ lab: gllanik , gallve, gllavinë, kllapë, kllapit. Going with broader [+back] [+lo] __ [+lab] here -- also includes shkalloj, shkallëm, kllogjër 
 l > lˠ / [+back] [+lo] __ [+lab]
-
-$DIACLEA CORRECTION D3.XVIII.2 recurrence of a-mutation with new contexts
-[+prim,+front,-tense,-round,-hi] > j ˈa / # ([mnas,mcont])* __ {[+cor,+cont,-son];[+cor,+cont,-nas] ([mnas,mcont,mvoi])+} [alo,-around,+syl]
 
 $DIACLEA CORRECTION A2.LI : first wave Slavic nasal vowels are unpacked to Vn, with ɑ for ɒ̃ and e for ɛ. Except if before a nasal. Weak of evidence of word final case. Bleeds d > ð. Recurs in LPA III with more specific outcomes. Counterbleeds Alb-internal metathesis A2.CLII. Feeds A2.LIII r > r: / #  ̠__ . Counterbled by A2.LXXI syncope.  Bleeds A2.CXI.
 [+syl,+nas] ∅ > [-round,-lab,-nas,+tense] n / __ ([-nas] (@)*) #
@@ -2282,7 +2310,7 @@ $ Resolving DIACLEA CORRECTION D4.III -- remaining ie̯ except in _R# to jɛ.
 
 
 $other bandaid -- handling of β. D3.F w goes to v when not in a diphthong; also of Slav ʝ (> ɟ)
-{β;ʝ} > {v;ɟ}
+{β;ʝ;ʑ} > {v;ɟ;ɟ}
 w > v / [+cons] __
 
 $DIACLEA CORRECTION A1.XXV after last early Slavic wave, loss of w/v/β in occlusive __ V; coalescence with low vowels to ɔ after velar stops 

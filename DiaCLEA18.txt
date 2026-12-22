@@ -1219,7 +1219,7 @@ $ DIACLEA CORRECTION A2.II -- disappearance of j/iota after labials before round
 $DIACLEA CORRECTION  D3.XVIII.December.3 -- ea from a-mutation to je in anterior __ r n/m/r : qerm, tjerrë, tjerr; 
 	$ (feeding A2.II.a.ii) merrë 
 		$ doesnțt happen after s -- could be sign that s has retracted at this point. 
-ˈe a̯ > ˈe / [+ant,-strid] __ r [+son,+cons]
+ˈe a̯ > ˈɛ / [+ant,-strid] __ r [+son,+cons]
 
 $DIACLEA CORRECTION A2.II.a.i -- deletions before unstressed round vowels  operating before u to delete j in rj, if after a vowel that is not the first non-initial vowle in the word (not the firstː en-boreanu > murrë) . Not the Vrja cases that ultimately become -e, after some i-mutation. Seems evident in Romanian too -- cerasiarium > cireșar, armissarius > armăsar, februarius > făurar, sagittārius > săgetător, sarcinarius > sa(r/l)ciner. All relevant etyma have a round vowel before the \protoform{rj} (in fact, it is always \protoform{\MPAaa} or \protoform{\MPAlaxO} which merges into it).  This does not operate after non-round vowels -- ɟʰorios > derr -- or after *w -- aureolus > rryell. Bleeds A2.LXVI.1
 [+front,-syl,-cons] > ∅ / [-syl] [+syl] ([-syl])* [-cons] r __ [-prim,+round]
@@ -1516,10 +1516,15 @@ $C1.B.XVI.ʎ
 ˈɛ > ˈɛː / [+strid] t __ [+lat]
 $ C1.B.XVI.t
 	$og, before first disjunction suppressed for having no effect -- ˈɛ > ˈɛː / {[-cons] [+cor,-lat,-nas,+son];[rson,rnas]} __  {[+cor,-lat,-nas] [+strid,+cont];([+cor,-lat,-nas]) [-delrel,-back,-voi]} [+son]
-ˈɛ > ˈɛː / [rson,rnas] __  {[+cor,-lat,-nas] [+strid,+cont];([+cor,-lat,-nas]) [-delrel,-hi,-voi]} [+son]
+ˈɛ > ˈɛː / [mson,mnas,ʒfront,ʒstrid] __  {[+cor,-lat,-nas] [+cont,nson,nnas,-back,-lab];([+cor,-lat,-nas]) [-delrel,-hi,-voi]} [+son]
 
 $ C1.B.XVI.d
-[+prim,-lo,-hi,-round] > [+long,-tense] / [nson,nnas] __   (r) [+voi,+cons,-son] ([+hi,-back,-nas]) [+back]
+	$ not tense vowels: gjerb, shteg, dergj, ndez; tjegull must have come in with short e. 
+ˈɛ > ˈɛː / [nson,nnas] __   (r) [+voi,+cons,-son] ([+hi,-back,-nas]) [+back]
+
+$ C1.B.XVI.k -- lengthening before final k (or kr) if after stop or sonorant: mjekër, pjekë, pjek, ndjek 
+ˈɛ > ˈɛː / [nnas,ncont] __ k ([+son]) [+syl] #
+
 
 $DIACLEA CORRECTION DV2.2.1B1 : but no ietation in the context TL __ 
 $j > ∅ / [-cont] [+cor,+son,-nas] __ ˈɛ 
@@ -2375,7 +2380,7 @@ $DIACLEA CORRECTION A1.XXX.2 deletion of second (V2) element in #/N C V1-stres C
 [-stres] > ∅ / # ((@)* [+nas,+cons]) [+cons] [-stres] [+cons] __ [+cons] (@)* [+prim] 
 
 $DIACLEA CORRECTION A2.CXXX LPA III deletion of nonstrident first element of clusters ending in nonsonorant if its sonorance mismatches its consonantality. Counterfed by A1.XXX.3 ; either counterfed by A1.XXX.1 or bled by A2.LXXXXI.bn as fed by it. 
-[-syl,ason,-acons,-strid] > ∅  / __ [+cons] [-son]
+[-syl,ason,-acons,-strid] > ∅  / __ [+cons,-syl] [-son]
 
 $DIACLEA CORRECTION A1.XXX.1 deletion of first unstressed element in V1-stres T V2 #
 [-stres] > ∅ / __ [-cont,-son] [-stres] #

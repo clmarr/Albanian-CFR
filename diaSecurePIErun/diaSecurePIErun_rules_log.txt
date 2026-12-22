@@ -216,7 +216,7 @@ j > ∅ / [+cons,+front] __
 ∅ > j / [+son,+cor,-lat,-nas] ( [-cons] )* [+delrel] __ [+prim]
 ɪ̯ > ∅ / [-cons] [-syl,-lat,-front] __ [+syl] [+front]
 j > ɪ̯ / __ ɑ
-ˈe a̯ > ˈe / [+ant,-strid] __ r [+son,+cons]
+ˈe a̯ > ˈɛ / [+ant,-strid] __ r [+son,+cons]
 [+front,-syl,-cons] > ∅ / [-syl] [+syl] ( [-syl] )* [-cons] r __ [-prim,+round]
 r > rː / [-cons] __ j [-cons]
 [+front,-syl,-cons] > ∅ / [+cons,+lab] __ [eprim,!eround]
@@ -288,9 +288,10 @@ s > ʃ
 [+syl,+round,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] 
 [+prim,-tense] > [+long] / # __
 ˈɛ > ˈɛː / [+strid] t __ [+lat]
-ˈɛ > ˈɛː / [rson,rnas] __ [+cor,-lat,-nas] [+strid,+cont] [+son]
-ˈɛ > ˈɛː / [rson,rnas] __ ( [+cor,-lat,-nas] ) [-delrel,-hi,-voi] [+son]
-[+prim,-lo,-hi,-round] > [+long,-tense,-cons,-lat,+cont,0delrel] / [nson,nnas] __ ( r ) [+voi,+cons,-son] ( [+hi,-back,-nas] ) [+back]
+ˈɛ > ˈɛː / [mson,mnas,ʒfront,ʒstrid] __ [+cor,-lat,-nas] [+cont,nson,nnas,-back,-lab] [+son]
+ˈɛ > ˈɛː / [mson,mnas,ʒfront,ʒstrid] __ ( [+cor,-lat,-nas] ) [-delrel,-hi,-voi] [+son]
+ˈɛ > ˈɛː / [nson,nnas] __ ( r ) [+voi,+cons,-son] ( [+hi,-back,-nas] ) [+back]
+ˈɛ > ˈɛː / [nnas,ncont] __ k ( [+son] ) [+syl] #
 [-prim,-nas] > [-long,-splng] / # __
 [+stres,-prim] > [+long] / [+nas] __ [+cor,-delrel]
 [+stres,-prim,+lo,-round,-nas,-long] > ɐ / [-back] __ [-cont,-voi] [+cont]
@@ -491,7 +492,7 @@ j > ∅ / [+front,+cons] __
 [-stres,-round,-lo] > ∅ / [+lo] ( [+cont] )* [+son,-syl,whi,!wcons] __ [+strid,-voi]
 [+lo,+nas,-long,-round] > [-lo,-tense,-front,+back,-cons,-lat,+cont,0delrel] 
 [-stres] > ∅ / # ( ( @ )* [+nas,+cons] ) [+cons] [-stres] [+cons] __ [+cons] ( @ )* [+prim]
-[-syl,ason,!acons,-strid] > ∅ / __ [+cons] [-son]
+[-syl,ason,!acons,-strid] > ∅ / __ [+cons,-syl] [-son]
 [-stres] > ∅ / __ [-cont,-son] [-stres] #
 [-stres] [-syl] [-stres] > ∅ [-syl,0stres,0prim] ∅/ @ [+cons] [+cons] __ [+cons] [+prim]
 [-cont,-cor] > ∅ / [-lo] __ [+nas,+cons]

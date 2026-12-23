@@ -270,7 +270,7 @@ w > v / [+syl] __ ( [+back] )* [+lo] #
 [-tense,+lo,+front] > [+hi,-lo,+tense,+long,-cons,-lat,+cont,0delrel] / [ason,+cons] __ [ason,+cons]
 [+lo,-tense,+syl,+front] > [-lo,+tense,+long,-cons,-lat,+cont,0delrel] / [+cons,-strid] ( [-cons] ) __ [-syl] [+front]
 [+stres,βround,!βhi] w [-stres] > [+round,+lab,+back,-front,!βtense,-lo] ə̯ ∅
-[+stres] w > [+long] ∅
+[+stres] w > [+long,+tense,-cons,-lat,+cont,0delrel] ∅
 [+front,-lo,-prim,-round] > j / [-cor,uhi,!ulo,asyl] __ [+son,!asyl]
 [+lo,-nas,-prim] > [-round,-lab] / @ __ [-son] ( [-son] ) [+syl,-front]
 s > t͡s / [+cons] __ [+cons,-cor]
@@ -468,6 +468,8 @@ n > m / __ [+lab,-cont]
 [-voi,+cor,-cont] j > c
 [-round,+hi,cprim,+stres] [-syl,-cons,-hi] > j [cprim,-tense,-cons,-lat,+cont,0delrel]/ __ [+son] @
 [-round,+hi,cprim,+stres] [-syl,-cons,-hi] > j [cprim,-tense,-cons,-lat,+cont,0delrel]/ __ [-son]
+ɾ > ∅ / [-cont] ˈi e̯ __
+ˈi e̯ > j ˈɛ / [-front] __ [+cont,-front]
 {β;ʝ;ʑ} > {v;ɟ;ɟ} 
 w > v / [+cons] __
 [+lo] > [-lo,-tense,+lab,+round,-front,+back,-cons,-lat,+cont,0delrel] / [-cont,+back] v __

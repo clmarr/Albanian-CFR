@@ -1,34 +1,41 @@
 Derivation file for run '../Albanian-CFR/APIErun'; form ID 264:
-#ql̩χˈewneoχ# >>> *#klˠ̬̈ˈaj# ( GOLD : #cˈaj#) :
-q l̩ χ ˈe w n e o χ 
-*#ql̩χˈɑwneoχ# | 0 : [+syl,-hi,+front] > [!βlo,βround,βlab,+back,-front] / [-cor,-son,+cont,βhi,βround] __
-*#ql̩χˈɑwnioχ# | 2 : e > i / __ [+back,+syl]
-*#ql̩χˈɑwnjoχ# | 4 : [+hi,-prim] > [-syl,0stres,0prim] / __ [+syl]
-*#ql̩χˈɑwnjoː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
-Proto-Balkan-Indo-European stage form : *#ql̩χˈɑwnjoː#
-*#ql̩ˈɑwnjoː# | 18 : [-cor,-son,+cont] > ∅ / __ [-cons]
-Archaic Proto-Albanian stage form : *#ql̩ˈɑwnjoː#
-*#kl̩ˈɑwnjoː# | 89 : [-cont,+back] > [+hi,-lo] 
-Classical Proto-Albanian stage form : *#kl̩ˈɑwnjoː#
-*#klˠ̬̈ˈɑwnjoː# | 104 : [-lo,+syl,-stres] > [-syl,+hi,-long,0stres,0prim,-splng] / __ [+syl]
-*#klˠ̬̈ˈɑwnju# | 129 : [+round,-lo,-prim,-hi] > [+hi,-long,-splng] 
-Middle Proto-Albanian I stage form : *#klˠ̬̈ˈɑwnju#
-*#klˠ̬̈ˈɑwɲu# | 146 : [+nas,-lab] [+hi,+front,+cont,-syl] > ɲ
-Middle Proto-Albanian II stage form : *#klˠ̬̈ˈɑwɲu#
-*#klˠ̬̈ˈɑβɲu# | 200 : w > β 
-*#klˠ̬̈ˈɑwɲu# | 203 : β > w / [-cons] __
-*#klˠ̬̈ˈawɲu# | 248 : [+lo,-round,-nas,+tense] > [+front,-back] 
-Late Proto-Albanian I stage form : *#klˠ̬̈ˈawɲu#
-*#klˠ̬̈ˈaːɲu# | 271 : [+stres] w > [+long] ∅
-*#klˠ̬̈ˈãːɲu# | 343 : [-cons] > [+nas] / __ [+nas,+cons]
-Late Proto-Albanian II stage form : *#klˠ̬̈ˈãːɲu#
-*#klˠ̬̈ˈãːɲə# | 429 : [-stres,+round,-lo] > ə / __ #
-Late Proto-Albanian III stage form : *#klˠ̬̈ˈãːɲə#
-*#klˠ̬̈ˈãːɲ# | 440 : [-back,-front,-stres] > ∅ / __ #
-Proto-Tosk-SGheg stage form : *#klˠ̬̈ˈãːɲ#
-Proto-Tosk stage form : *#klˠ̬̈ˈãːɲ#
-*#klˠ̬̈ˈaːɲ# | 576 : [-cons,+nas] > [-nas] 
-*#klˠ̬̈ˈaɲ# | 596 : [+long] > [-long,-splng] 
-Old North Tosk stage form : *#klˠ̬̈ˈaɲ#
-*#klˠ̬̈ˈaj# | 610 : ɲ > j / [-hi] __ #
-Final form : *#klˠ̬̈ˈaj#
+#clowsnˈejoχ# >>> *#cˈaɾ# ( GOLD : #cˈaj#) :
+c l o w s n ˈe j o χ 
+*#clowsnˈejoː# | 5 : [+syl,-cons] [-cor,-son,+cont] > [+long] ∅/ __ ( [-syl] ( @ )* ) #
+Proto-Balkan-Indo-European stage form : *#clowsnˈejoː#
+*#clowsnˈeoː# | 20 : [-cons,-syl] > ∅ / [+syl,-lo,-long] __ [-prim]
+*#qlowsnˈeoː# | 27 : [-cont,+hi,-sg] > [-front,+back,-hi,-round,-lab] / __ [+cons,+son]
+*#qlownˈeoː# | 51 : s > ∅ / __ [+cons,+son,-syl]
+*#qlɑwnˈeoː# | 60 : [+round,-hi,+syl,-long] > [+lo,-round,-lab] 
+Archaic Proto-Albanian stage form : *#qlɑwnˈeoː#
+*#klɑwnˈeoː# | 89 : [-cont,+back] > [+hi,-lo] 
+Classical Proto-Albanian stage form : *#klɑwnˈeoː#
+*#klɑwnˈɛoː# | 124 : [-lo,+syl,-long,-cons,bback,!bfront] > [-tense,-cons,-lat,+cont,0delrel] 
+*#klɑwnˈɛu# | 129 : [+round,-lo,-prim,-hi] > [+hi,-long,-splng] 
+Middle Proto-Albanian I stage form : *#klɑwnˈɛu#
+Middle Proto-Albanian II stage form : *#klɑwnˈɛu#
+*#klˈɑwnˈɛu# | 187 : [+syl] > [+prim,+tense,+stres,+syl,-cons,+son,-lat,+cont,0delrel] / __ ( [-syl] )* [+prim] ( ( [-cons,-syl,-front] ) [+syl] ( [-syl] )* ) #
+*#klˈɑwnɛu# | 188 : [+prim] > [-stres,-prim,+syl,+son] / [+lo,+prim] [-nas] [-syl] ( [-syl] )* __ ( ( [-cons,-syl] ) [+syl] ( [-syl] )* ) #
+*#klˈɑwnɪu# | 192 : [-stres,+front,-lo] > [+hi,-tense,-cons,-lat,+cont,0delrel] / [+cons] __
+*#klˈɑβnɪu# | 201 : w > β 
+*#klˈɑwnɪu# | 204 : β > w / [-cons] __
+*#klˈawnɪu# | 251 : [+lo,-round,-nas,+tense] > [+front,-back] 
+Late Proto-Albanian I stage form : *#klˈawnɪu#
+*#klˈaːnɪu# | 272 : [+stres] w > [+long,+tense,-cons,-lat,+cont,0delrel] ∅
+*#klˈaːnɪ# | 308 : [+syl] [-stres,-lo] > [+syl,+son] ∅
+*#klˈaːɾ̃ɪ# | 322 : n > ɾ̃ / [+syl,-hi] __ [+syl]
+*#klˈãːɾ̃ɪ# | 345 : [-cons] > [+nas] / __ [+nas,+cons]
+Late Proto-Albanian II stage form : *#klˈãːɾ̃ɪ#
+*#klˈãːɾ̃ə# | 388 : {ɪ;ɪ̃} > {ə;ə̃} 
+Late Proto-Albanian III stage form : *#klˈãːɾ̃ə#
+*#klˈãːɾ̃# | 442 : [-back,-front,-stres] > ∅ / __ #
+*#kʎˈãːɾ̃# | 557 : l > ʎ / [-cont,+hi] __
+Proto-Tosk-SGheg stage form : *#kʎˈãːɾ̃#
+Proto-Tosk stage form : *#kʎˈãːɾ̃#
+*#kʎˈaːɾ̃# | 580 : [-cons,+nas] > [-nas] 
+*#kʎˈaːɾ# | 583 : ɾ̃ > ɾ 
+*#kjˈaːɾ# | 592 : ʎ > j 
+*#cˈaːɾ# | 593 : [+back,-cont] j > [-back,+front] ∅
+*#cˈaɾ# | 600 : [+long] > [-long,-splng] 
+Old North Tosk stage form : *#cˈaɾ#
+Final form : *#cˈaɾ#
